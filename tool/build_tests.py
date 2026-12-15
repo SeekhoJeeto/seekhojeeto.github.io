@@ -160,6 +160,7 @@ def subject_pools(merged, subject):
         "sst": ("SST Test", "सामाजिक विज्ञान टेस्ट"),
         "gk": ("GK Test", "सामान्य ज्ञान टेस्ट"),
         "computer": ("Computer & AI Test", "कंप्यूटर और AI टेस्ट"),
+        "haryana": ("Haryana GK Test", "हरियाणा जीके टेस्ट"),
     }
     en, hi = titles.get(subject, ("Test", "टेस्ट"))
     for cls in CLASSES:
