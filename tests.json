@@ -325355,6 +325355,5118 @@
     ]
    },
    {
+    "id": "haryana-10-2026-12-15",
+    "subject": "haryana",
+    "class": "10",
+    "date": "2026-12-15",
+    "title": {
+     "en": "Test — Class 10",
+     "hi": "टेस्ट — कक्षा 10"
+    },
+    "duration_min": 30,
+    "marks": 25,
+    "questions": [
+     {
+      "q": {
+       "en": "Which of these towns lies in the same district as Gohana?",
+       "hi": "गोहाना के समान जिले में कौन-सा कस्बा है?"
+      },
+      "o": {
+       "en": [
+        "Narnaund",
+        "Ganaur",
+        "Naraingarh",
+        "Uklana"
+       ],
+       "hi": [
+        "नारनौंद",
+        "गन्नौर",
+        "नारायणगढ़",
+        "उकलाना"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Gohana and Ganaur are both towns of Sonipat district.",
+       "hi": "गोहाना और गन्नौर दोनों सोनीपत जिले के कस्बे हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district of Haryana is Kalanaur located?",
+       "hi": "कलानौर हरियाणा के किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Rohtak",
+        "Bhiwani",
+        "Hisar",
+        "Rohtak"
+       ],
+       "hi": [
+        "रोहतक",
+        "भिवानी",
+        "हिसार",
+        "रोहतक"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Kalanaur is a town in Rohtak district.",
+       "hi": "कलानौर रोहतक जिले का एक कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in the same district as Badhra?",
+       "hi": "बाढड़ा के समान जिले में कौन-सा कस्बा है?"
+      },
+      "o": {
+       "en": [
+        "Sadhaura",
+        "Charkhi Dadri",
+        "Saha",
+        "Faridabad"
+       ],
+       "hi": [
+        "साधौरा",
+        "चरखी दादरी",
+        "साहा",
+        "फरीदाबाद"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Badhra and Charkhi Dadri are both towns of Charkhi Dadri district.",
+       "hi": "बाढड़ा और चरखी दादरी दोनों चरखी दादरी जिले के कस्बे हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns is NOT in the same district as Safidon?",
+       "hi": "सफीदों के जिले में कौन-सा कस्बा नहीं है?"
+      },
+      "o": {
+       "en": [
+        "Julana",
+        "Kharkhoda",
+        "Uchana",
+        "Narwana"
+       ],
+       "hi": [
+        "जुलाना",
+        "खरखौदा",
+        "उचाना",
+        "नरवाना"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Kharkhoda is in a different district; the other three share Safidon's district.",
+       "hi": "खरखौदा दूसरे जिले में है; शेष तीन सफीदों के जिले में हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Maruti Suzuki's Manesar plant is located in which district?",
+       "hi": "मारुति सुजुकी का मानेसर संयंत्र किस जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Rewari",
+        "Faridabad",
+        "Jhajjar",
+        "Gurugram"
+       ],
+       "hi": [
+        "रेवाड़ी",
+        "फरीदाबाद",
+        "झज्जर",
+        "गुरुग्राम"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Manesar falls in Gurugram district of southern Haryana.",
+       "hi": "मानेसर दक्षिणी हरियाणा के गुरुग्राम जिले में आता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in the same district as Machhrauli?",
+       "hi": "माछरौली के समान जिले में कौन-सा कस्बा है?"
+      },
+      "o": {
+       "en": [
+        "Beri",
+        "Sirsa",
+        "Taoru",
+        "Radaur"
+       ],
+       "hi": [
+        "बेरी",
+        "सिरसा",
+        "तावडू",
+        "रादौर"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Machhrauli and Beri are both towns of Jhajjar district.",
+       "hi": "माछरौली और बेरी दोनों झज्जर जिले के कस्बे हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Maharshi Dayanand University, Rohtak, was established in which year?",
+       "hi": "महर्षि दयानंद विश्वविद्यालय, रोहतक की स्थापना किस वर्ष हुई?"
+      },
+      "o": {
+       "en": [
+        "1976",
+        "1966",
+        "1956",
+        "1986"
+       ],
+       "hi": [
+        "1976",
+        "1966",
+        "1956",
+        "1986"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "MDU Rohtak was established in 1976.",
+       "hi": "एमडीयू रोहतक की स्थापना 1976 में हुई।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns is NOT in the same district as Gohana?",
+       "hi": "गोहाना के जिले में कौन-सा कस्बा नहीं है?"
+      },
+      "o": {
+       "en": [
+        "Rai",
+        "Badshahpur",
+        "Kharkhoda",
+        "Kundli"
+       ],
+       "hi": [
+        "राई",
+        "बादशाहपुर",
+        "खरखौदा",
+        "कुंडली"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Badshahpur is in a different district; the other three share Gohana's district.",
+       "hi": "बादशाहपुर दूसरे जिले में है; शेष तीन गोहाना के जिले में हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district of Haryana is Farrukhnagar located?",
+       "hi": "फर्रुखनगर हरियाणा के किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Ambala",
+        "Gurugram",
+        "Gurugram",
+        "Karnal"
+       ],
+       "hi": [
+        "अंबाला",
+        "गुरुग्राम",
+        "गुरुग्राम",
+        "करनाल"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Farrukhnagar is a town in Gurugram district.",
+       "hi": "फर्रुखनगर गुरुग्राम जिले का एक कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in the same district as Bilaspur?",
+       "hi": "बिलासपुर के समान जिले में कौन-सा कस्बा है?"
+      },
+      "o": {
+       "en": [
+        "Narnaund",
+        "Buria",
+        "Gharaunda",
+        "Assandh"
+       ],
+       "hi": [
+        "नारनौंद",
+        "बुड़िया",
+        "घरौंडा",
+        "अस्संध"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Bilaspur and Buria are both towns of Yamunanagar district.",
+       "hi": "बिलासपुर और बुड़िया दोनों यमुनानगर जिले के कस्बे हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns is NOT in the same district as Loharu?",
+       "hi": "लोहारू के जिले में कौन-सा कस्बा नहीं है?"
+      },
+      "o": {
+       "en": [
+        "Bhiwani",
+        "Tosham",
+        "Pinjore",
+        "Bawani Khera"
+       ],
+       "hi": [
+        "भिवानी",
+        "तोशाम",
+        "पिंजौर",
+        "बवानी खेड़ा"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Pinjore is in a different district; the other three share Loharu's district.",
+       "hi": "पिंजौर दूसरे जिले में है; शेष तीन लोहारू के जिले में हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns is NOT in the same district as Bilaspur?",
+       "hi": "बिलासपुर के जिले में कौन-सा कस्बा नहीं है?"
+      },
+      "o": {
+       "en": [
+        "Radaur",
+        "Sadhaura",
+        "Jagadhri",
+        "Murthal"
+       ],
+       "hi": [
+        "रादौर",
+        "साधौरा",
+        "जगाधरी",
+        "मुरथल"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Murthal is in a different district; the other three share Bilaspur's district.",
+       "hi": "मुरथल दूसरे जिले में है; शेष तीन बिलासपुर के जिले में हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Bhakra Dam, a key source of water and power for Haryana, is located in which state?",
+       "hi": "हरियाणा के लिए जल और बिजली का प्रमुख स्रोत भाखड़ा बाँध किस राज्य में है?"
+      },
+      "o": {
+       "en": [
+        "Uttarakhand",
+        "Punjab",
+        "Himachal Pradesh",
+        "Jammu and Kashmir"
+       ],
+       "hi": [
+        "उत्तराखंड",
+        "पंजाब",
+        "हिमाचल प्रदेश",
+        "जम्मू और कश्मीर"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "The dam is on the Sutlej in Bilaspur district of Himachal Pradesh.",
+       "hi": "यह बाँध हिमाचल प्रदेश के बिलासपुर जिले में सतलुज नदी पर है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which Mughal emperor was defeated at the Battle of Karnal in 1739?",
+       "hi": "1739 के करनाल युद्ध में कौन-सा मुगल सम्राट पराजित हुआ?"
+      },
+      "o": {
+       "en": [
+        "Muhammad Shah",
+        "Aurangzeb",
+        "Bahadur Shah Zafar",
+        "Shah Alam II"
+       ],
+       "hi": [
+        "मुहम्मद शाह",
+        "औरंगजेब",
+        "बहादुर शाह ज़फर",
+        "शाह आलम द्वितीय"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Muhammad Shah Rangila was the Mughal emperor defeated by Nadir Shah.",
+       "hi": "नादिर शाह से पराजित मुगल सम्राट मुहम्मद शाह रंगीला थे।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district of Haryana is Kharkhoda located?",
+       "hi": "खरखौदा हरियाणा के किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Sonipat",
+        "Yamunanagar",
+        "Fatehabad",
+        "Kaithal"
+       ],
+       "hi": [
+        "सोनीपत",
+        "यमुनानगर",
+        "फतेहाबाद",
+        "कैथल"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Kharkhoda is a town in Sonipat district.",
+       "hi": "खरखौदा सोनीपत जिले का एक कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns is NOT in the same district as Guhla?",
+       "hi": "गुहला के जिले में कौन-सा कस्बा नहीं है?"
+      },
+      "o": {
+       "en": [
+        "Pundri",
+        "Kalayat",
+        "Pinjore",
+        "Siwan"
+       ],
+       "hi": [
+        "पुंडरी",
+        "कलायत",
+        "पिंजौर",
+        "सिवान"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Pinjore is in a different district; the other three share Guhla's district.",
+       "hi": "पिंजौर दूसरे जिले में है; शेष तीन गुहला के जिले में हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "The Haryana region in ancient times lay mainly within which mahajanapada?",
+       "hi": "प्राचीन काल में हरियाणा क्षेत्र मुख्यतः किस महाजनपद में आता था?"
+      },
+      "o": {
+       "en": [
+        "Kuru",
+        "Magadha",
+        "Avanti",
+        "Kosala"
+       ],
+       "hi": [
+        "कुरु",
+        "मगध",
+        "अवंती",
+        "कोसल"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "The Kuru mahajanapada covered the region around Kurukshetra and Delhi.",
+       "hi": "कुरु महाजनपद कुरुक्षेत्र और दिल्ली के आसपास का क्षेत्र था।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district of Haryana is Beri located?",
+       "hi": "बेरी हरियाणा के किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Jhajjar",
+        "Fatehabad",
+        "Kaithal",
+        "Palwal"
+       ],
+       "hi": [
+        "झज्जर",
+        "फतेहाबाद",
+        "कैथल",
+        "पलवल"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Beri is a town in Jhajjar district.",
+       "hi": "बेरी झज्जर जिले का एक कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in the same district as Sampla?",
+       "hi": "सांपला के समान जिले में कौन-सा कस्बा है?"
+      },
+      "o": {
+       "en": [
+        "Hisar",
+        "Jakhal",
+        "Jagadhri",
+        "Lakhan Majra"
+       ],
+       "hi": [
+        "हिसार",
+        "जाखल",
+        "जगाधरी",
+        "लखन माजरा"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Sampla and Lakhan Majra are both towns of Rohtak district.",
+       "hi": "सांपला और लखन माजरा दोनों रोहतक जिले के कस्बे हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "The Aravalli hills in Haryana lie mainly in which part of the state?",
+       "hi": "हरियाणा में अरावली पहाड़ियाँ मुख्यतः राज्य के किस भाग में हैं?"
+      },
+      "o": {
+       "en": [
+        "The north",
+        "The west",
+        "The centre",
+        "The south"
+       ],
+       "hi": [
+        "उत्तर",
+        "पश्चिम",
+        "मध्य",
+        "दक्षिण"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "The Aravalli range runs through southern Haryana near Gurugram, Nuh and Mahendragarh.",
+       "hi": "अरावली श्रेणी गुरुग्राम, नूह और महेंद्रगढ़ के निकट दक्षिणी हरियाणा से गुजरती है।"
+      }
+     },
+     {
+      "q": {
+       "en": "The Indian Institute of Wheat and Barley Research is located at which place?",
+       "hi": "भारतीय गेहूँ एवं जौ अनुसंधान संस्थान किस स्थान पर है?"
+      },
+      "o": {
+       "en": [
+        "Hisar",
+        "Karnal",
+        "Ludhiana",
+        "Panipat"
+       ],
+       "hi": [
+        "हिसार",
+        "करनाल",
+        "लुधियाना",
+        "पानीपत"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "The institute, earlier the Directorate of Wheat Research, is at Karnal.",
+       "hi": "यह संस्थान, जो पहले गेहूँ अनुसंधान निदेशालय था, करनाल में है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in the same district as Tohana?",
+       "hi": "टोहाना के समान जिले में कौन-सा कस्बा है?"
+      },
+      "o": {
+       "en": [
+        "Jakhal",
+        "Uklana",
+        "Meham",
+        "Hassanpur"
+       ],
+       "hi": [
+        "जाखल",
+        "उकलाना",
+        "महम",
+        "हसनपुर"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Tohana and Jakhal are both towns of Fatehabad district.",
+       "hi": "टोहाना और जाखल दोनों फतेहाबाद जिले के कस्बे हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns is NOT in the same district as Siwan?",
+       "hi": "सिवान के जिले में कौन-सा कस्बा नहीं है?"
+      },
+      "o": {
+       "en": [
+        "Kalayat",
+        "Pundri",
+        "Sirsa",
+        "Guhla"
+       ],
+       "hi": [
+        "कलायत",
+        "पुंडरी",
+        "सिरसा",
+        "गुहला"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Sirsa is in a different district; the other three share Siwan's district.",
+       "hi": "सिरसा दूसरे जिले में है; शेष तीन सिवान के जिले में हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in the same district as Bapoli?",
+       "hi": "बापोली के समान जिले में कौन-सा कस्बा है?"
+      },
+      "o": {
+       "en": [
+        "Meham",
+        "Bawal",
+        "Kharkhoda",
+        "Israna"
+       ],
+       "hi": [
+        "महम",
+        "बावल",
+        "खरखौदा",
+        "इसराना"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Bapoli and Israna are both towns of Panipat district.",
+       "hi": "बापोली और इसराना दोनों पानीपत जिले के कस्बे हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns is NOT in the same district as Rania?",
+       "hi": "रानिया के जिले में कौन-सा कस्बा नहीं है?"
+      },
+      "o": {
+       "en": [
+        "Kalanwali",
+        "Ellenabad",
+        "Lakhan Majra",
+        "Dabwali"
+       ],
+       "hi": [
+        "कालांवाली",
+        "ऐलनाबाद",
+        "लखन माजरा",
+        "डबवाली"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Lakhan Majra is in a different district; the other three share Rania's district.",
+       "hi": "लखन माजरा दूसरे जिले में है; शेष तीन रानिया के जिले में हैं।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "haryana-11-2026-12-15",
+    "subject": "haryana",
+    "class": "11",
+    "date": "2026-12-15",
+    "title": {
+     "en": "Test — Class 11",
+     "hi": "टेस्ट — कक्षा 11"
+    },
+    "duration_min": 30,
+    "marks": 25,
+    "questions": [
+     {
+      "q": {
+       "en": "HARCO Bank is the short name of which Haryana institution?",
+       "hi": "हारको बैंक हरियाणा की किस संस्था का संक्षिप्त नाम है?"
+      },
+      "o": {
+       "en": [
+        "Haryana Cooperative Housing Board",
+        "Haryana Agro Credit Corporation",
+        "Haryana State Cooperative Apex Bank",
+        "Haryana Rural Credit Organisation"
+       ],
+       "hi": [
+        "हरियाणा सहकारी आवास बोर्ड",
+        "हरियाणा कृषि साख निगम",
+        "हरियाणा राज्य सहकारी शीर्ष बैंक",
+        "हरियाणा ग्रामीण साख संगठन"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "HARCO Bank is the apex of the short-term cooperative credit structure in Haryana.",
+       "hi": "हारको बैंक हरियाणा में अल्पकालिक सहकारी साख संरचना का शीर्ष है।"
+      }
+     },
+     {
+      "q": {
+       "en": "The Ravi and the Beas, whose waters Haryana claims a share of, are tributaries of which river system?",
+       "hi": "रावी और ब्यास, जिनके जल में हरियाणा अपना हिस्सा मानता है, किस नदी प्रणाली की सहायक नदियाँ हैं?"
+      },
+      "o": {
+       "en": [
+        "Godavari",
+        "Indus",
+        "Ganga",
+        "Brahmaputra"
+       ],
+       "hi": [
+        "गोदावरी",
+        "सिंधु",
+        "गंगा",
+        "ब्रह्मपुत्र"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "The Ravi and the Beas join the Chenab and finally the Indus in Pakistan.",
+       "hi": "रावी और ब्यास चिनाब में और अंततः पाकिस्तान में सिंधु में मिलती हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "How many districts are there in Faridabad division of Haryana?",
+       "hi": "हरियाणा के फरीदाबाद मंडल में कितने जिले हैं?"
+      },
+      "o": {
+       "en": [
+        "3",
+        "4",
+        "2",
+        "5"
+       ],
+       "hi": [
+        "3",
+        "4",
+        "2",
+        "5"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Faridabad division has 3 districts: Faridabad, Palwal, Nuh.",
+       "hi": "फरीदाबाद मंडल में 3 जिले हैं: Faridabad, Palwal, Nuh।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in the same district as Palwal?",
+       "hi": "पलवल के समान जिले में कौन-सा कस्बा है?"
+      },
+      "o": {
+       "en": [
+        "Rai",
+        "Hassanpur",
+        "Morni",
+        "Jagadhri"
+       ],
+       "hi": [
+        "राई",
+        "हसनपुर",
+        "मोरनी",
+        "जगाधरी"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Palwal and Hassanpur are both towns of Palwal district.",
+       "hi": "पलवल और हसनपुर दोनों पलवल जिले के कस्बे हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "For reclaiming sodic soils in Haryana, farmers most commonly apply which material?",
+       "hi": "हरियाणा में क्षारीय मिट्टी के सुधार के लिए किसान सबसे सामान्यतः कौन-सी सामग्री डालते हैं?"
+      },
+      "o": {
+       "en": [
+        "Coarse sand",
+        "Gypsum",
+        "Urea",
+        "Lime"
+       ],
+       "hi": [
+        "मोटी रेत",
+        "जिप्सम",
+        "यूरिया",
+        "चूना"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Gypsum supplies calcium that displaces sodium in sodic soils and improves them.",
+       "hi": "जिप्सम कैल्शियम देता है जो क्षारीय मिट्टी में सोडियम को हटाकर उसे सुधारता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns is NOT in the same district as Hassanpur?",
+       "hi": "हसनपुर के जिले में कौन-सा कस्बा नहीं है?"
+      },
+      "o": {
+       "en": [
+        "Murthal",
+        "Hodal",
+        "Hathin",
+        "Palwal"
+       ],
+       "hi": [
+        "मुरथल",
+        "होडल",
+        "हथीन",
+        "पलवल"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Murthal is in a different district; the other three share Hassanpur's district.",
+       "hi": "मुरथल दूसरे जिले में है; शेष तीन हसनपुर के जिले में हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which tribunal was constituted to decide the sharing of the Ravi-Beas waters among Punjab, Haryana and Rajasthan?",
+       "hi": "पंजाब, हरियाणा और राजस्थान के बीच रावी-ब्यास जल के बँटवारे का निर्णय करने के लिए कौन-सा अधिकरण गठित किया गया था?"
+      },
+      "o": {
+       "en": [
+        "Krishna Waters Tribunal",
+        "Narmada Waters Tribunal",
+        "Ravi-Beas Waters Tribunal",
+        "Cauvery Waters Tribunal"
+       ],
+       "hi": [
+        "कृष्णा जल अधिकरण",
+        "नर्मदा जल अधिकरण",
+        "रावी-ब्यास जल अधिकरण",
+        "कावेरी जल अधिकरण"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "The Ravi-Beas Waters Tribunal, headed by Justice Eradi, gave its award on the sharing of these waters.",
+       "hi": "न्यायमूर्ति एराडी की अध्यक्षता वाले रावी-ब्यास जल अधिकरण ने इन जलों के बँटवारे पर अपना निर्णय दिया।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which vigorous folk dance of Haryana is traditionally performed by men of the Ahir community?",
+       "hi": "हरियाणा का कौन-सा ओजस्वी लोक नृत्य पारंपरिक रूप से अहीर समुदाय के पुरुषों द्वारा किया जाता है?"
+      },
+      "o": {
+       "en": [
+        "Dhamal",
+        "Kummi",
+        "Chhau",
+        "Yakshagana"
+       ],
+       "hi": [
+        "धमाल",
+        "कुम्मी",
+        "छऊ",
+        "यक्षगान"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Dhamal is a lively Haryanvi folk dance performed to the beat of the dhol.",
+       "hi": "धमाल एक जीवंत हरियाणवी लोक नृत्य है जो ढोल की ताल पर किया जाता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in the same district as Ganaur?",
+       "hi": "गन्नौर के समान जिले में कौन-सा कस्बा है?"
+      },
+      "o": {
+       "en": [
+        "Kalayat",
+        "Matanhail",
+        "Bahadurgarh",
+        "Kundli"
+       ],
+       "hi": [
+        "कलायत",
+        "मातनहेल",
+        "बहादुरगढ़",
+        "कुंडली"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Ganaur and Kundli are both towns of Sonipat district.",
+       "hi": "गन्नौर और कुंडली दोनों सोनीपत जिले के कस्बे हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "In Haryana's groundwater assessments, 'over-exploited' blocks are those where",
+       "hi": "हरियाणा के भूजल आकलन में 'अति-दोहित' खंड वे होते हैं जहाँ"
+      },
+      "o": {
+       "en": [
+        "groundwater is unfit for drinking",
+        "canal water is unavailable",
+        "extraction exceeds annual recharge",
+        "the water table is rising rapidly"
+       ],
+       "hi": [
+        "भूजल पीने योग्य नहीं है",
+        "नहर जल उपलब्ध नहीं है",
+        "निकासी वार्षिक पुनर्भरण से अधिक है",
+        "भूजल स्तर तेजी से बढ़ रहा है"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "A block is called over-exploited when groundwater drawn out is more than what is recharged each year.",
+       "hi": "जब भूजल की निकासी प्रतिवर्ष पुनर्भरण से अधिक हो जाती है तो खंड अति-दोहित कहलाता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "In Haryana and Punjab, the charge levied on farmers for canal water is known as",
+       "hi": "हरियाणा और पंजाब में किसानों से नहर जल के लिए लिया जाने वाला शुल्क किस नाम से जाना जाता है?"
+      },
+      "o": {
+       "en": [
+        "abiana",
+        "lagaan",
+        "khiraj",
+        "malba"
+       ],
+       "hi": [
+        "अबियाना",
+        "लगान",
+        "खिराज",
+        "मालबा"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Abiana is the water rate charged for canal irrigation in this region.",
+       "hi": "अबियाना इस क्षेत्र में नहर सिंचाई पर लिया जाने वाला जल-शुल्क है।"
+      }
+     },
+     {
+      "q": {
+       "en": "The 'khes', a well-known traditional product of Haryana's weavers, is",
+       "hi": "'खेस', हरियाणा के बुनकरों का प्रसिद्ध पारंपरिक उत्पाद, क्या है?"
+      },
+      "o": {
+       "en": [
+        "a glazed clay pot",
+        "a brass water vessel",
+        "a leather shoe",
+        "a thick woven cotton blanket"
+       ],
+       "hi": [
+        "चमकीला मिट्टी का बर्तन",
+        "पीतल का जलपात्र",
+        "चमड़े का जूता",
+        "मोटी बुनी हुई सूती चादर"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "The khes is a sturdy handwoven cotton blanket traditionally used in Haryana households.",
+       "hi": "खेस मजबूत हाथ से बुनी सूती चादर है जो पारंपरिक रूप से हरियाणा के घरों में प्रयोग होती है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in the same district as Taoru?",
+       "hi": "तावडू के समान जिले में कौन-सा कस्बा है?"
+      },
+      "o": {
+       "en": [
+        "Kalayat",
+        "Ferozepur Jhirka",
+        "Kalanwali",
+        "Tosham"
+       ],
+       "hi": [
+        "कलायत",
+        "फिरोजपुर झिरका",
+        "कालांवाली",
+        "तोशाम"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Taoru and Ferozepur Jhirka are both towns of Nuh district.",
+       "hi": "तावडू और फिरोजपुर झिरका दोनों नूह जिले के कस्बे हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Saang, a popular folk theatre form with music and dance, belongs mainly to which state?",
+       "hi": "संगीत और नृत्य से युक्त लोकप्रिय लोक नाट्य विधा सांग मुख्यतः किस राज्य की है?"
+      },
+      "o": {
+       "en": [
+        "Gujarat",
+        "Odisha",
+        "Haryana",
+        "Maharashtra"
+       ],
+       "hi": [
+        "गुजरात",
+        "ओडिशा",
+        "हरियाणा",
+        "महाराष्ट्र"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Saang, also spelt Swang, is the traditional folk theatre of Haryana.",
+       "hi": "सांग, जिसे स्वांग भी लिखा जाता है, हरियाणा का पारंपरिक लोक नाट्य है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns is NOT in the same district as Farrukhnagar?",
+       "hi": "फर्रुखनगर के जिले में कौन-सा कस्बा नहीं है?"
+      },
+      "o": {
+       "en": [
+        "Sohna",
+        "Manesar",
+        "Pataudi",
+        "Nissing"
+       ],
+       "hi": [
+        "सोहना",
+        "मानेसर",
+        "पटौदी",
+        "निसिंग"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Nissing is in a different district; the other three share Farrukhnagar's district.",
+       "hi": "निसिंग दूसरे जिले में है; शेष तीन फर्रुखनगर के जिले में हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns is NOT in the same district as Karnal?",
+       "hi": "करनाल के जिले में कौन-सा कस्बा नहीं है?"
+      },
+      "o": {
+       "en": [
+        "Ratia",
+        "Assandh",
+        "Indri",
+        "Gharaunda"
+       ],
+       "hi": [
+        "रतिया",
+        "अस्संध",
+        "इंद्री",
+        "घरौंडा"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Ratia is in a different district; the other three share Karnal's district.",
+       "hi": "रतिया दूसरे जिले में है; शेष तीन करनाल के जिले में हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns is NOT in the same district as Hathin?",
+       "hi": "हथीन के जिले में कौन-सा कस्बा नहीं है?"
+      },
+      "o": {
+       "en": [
+        "Kharkhoda",
+        "Hassanpur",
+        "Palwal",
+        "Hodal"
+       ],
+       "hi": [
+        "खरखौदा",
+        "हसनपुर",
+        "पलवल",
+        "होडल"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Kharkhoda is in a different district; the other three share Hathin's district.",
+       "hi": "खरखौदा दूसरे जिले में है; शेष तीन हथीन के जिले में हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in the same district as Charkhi Dadri?",
+       "hi": "चरखी दादरी के समान जिले में कौन-सा कस्बा है?"
+      },
+      "o": {
+       "en": [
+        "Bawal",
+        "Lakhan Majra",
+        "Siwan",
+        "Badhra"
+       ],
+       "hi": [
+        "बावल",
+        "लखन माजरा",
+        "सिवान",
+        "बाढड़ा"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Charkhi Dadri and Badhra are both towns of Charkhi Dadri district.",
+       "hi": "चरखी दादरी और बाढड़ा दोनों चरखी दादरी जिले के कस्बे हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Haryana's 'Bhavantar Bharpai Yojana' is meant to",
+       "hi": "हरियाणा की 'भावांतर भरपाई योजना' किस उद्देश्य से है?"
+      },
+      "o": {
+       "en": [
+        "compensate farmers when market prices of notified crops fall below a reference price",
+        "give free seeds to wheat growers",
+        "insure cattle against disease",
+        "provide pensions to farm labourers"
+       ],
+       "hi": [
+        "अधिसूचित फसलों के बाजार भाव संदर्भ मूल्य से नीचे जाने पर किसानों को मुआवजा देना",
+        "गेहूँ उगाने वालों को मुफ्त बीज देना",
+        "पशुओं का रोग बीमा करना",
+        "खेतिहर मजदूरों को पेंशन देना"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "The scheme pays farmers the gap between a reference price and the actual market price for notified crops.",
+       "hi": "यह योजना अधिसूचित फसलों के संदर्भ मूल्य और वास्तविक बाजार भाव के अंतर की राशि किसानों को देती है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these districts is NOT in Gurugram division?",
+       "hi": "इनमें से कौन-सा जिला गुरुग्राम मंडल में नहीं है?"
+      },
+      "o": {
+       "en": [
+        "Rewari",
+        "Ambala",
+        "Mahendragarh",
+        "Gurugram"
+       ],
+       "hi": [
+        "रेवाड़ी",
+        "अंबाला",
+        "महेंद्रगढ़",
+        "गुरुग्राम"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Ambala belongs to another division; the other three are in Gurugram division.",
+       "hi": "अंबाला दूसरे मंडल में है; शेष तीन गुरुग्राम मंडल में हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in the same district as Murthal?",
+       "hi": "मुरथल के समान जिले में कौन-सा कस्बा है?"
+      },
+      "o": {
+       "en": [
+        "Loharu",
+        "Gurugram",
+        "Matanhail",
+        "Rai"
+       ],
+       "hi": [
+        "लोहारू",
+        "गुरुग्राम",
+        "मातनहेल",
+        "राई"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Murthal and Rai are both towns of Sonipat district.",
+       "hi": "मुरथल और राई दोनों सोनीपत जिले के कस्बे हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in the same district as Yamunanagar?",
+       "hi": "यमुनानगर के समान जिले में कौन-सा कस्बा है?"
+      },
+      "o": {
+       "en": [
+        "Pundri",
+        "Sadhaura",
+        "Dabwali",
+        "Ganaur"
+       ],
+       "hi": [
+        "पुंडरी",
+        "साधौरा",
+        "डबवाली",
+        "गन्नौर"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Yamunanagar and Sadhaura are both towns of Yamunanagar district.",
+       "hi": "यमुनानगर और साधौरा दोनों यमुनानगर जिले के कस्बे हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which body allocates the waters of the upper Yamuna among Haryana, Uttar Pradesh, Rajasthan, Delhi and Himachal Pradesh?",
+       "hi": "ऊपरी यमुना के जल का बँटवारा हरियाणा, उत्तर प्रदेश, राजस्थान, दिल्ली और हिमाचल प्रदेश के बीच कौन-सी संस्था करती है?"
+      },
+      "o": {
+       "en": [
+        "Yamuna Pollution Control Board",
+        "Bhakra Beas Management Board",
+        "Upper Yamuna River Board",
+        "Central Water Commission"
+       ],
+       "hi": [
+        "यमुना प्रदूषण नियंत्रण बोर्ड",
+        "भाखड़ा ब्यास प्रबंध बोर्ड",
+        "ऊपरी यमुना नदी बोर्ड",
+        "केंद्रीय जल आयोग"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "The Upper Yamuna River Board regulates and allocates upper Yamuna water among the basin states.",
+       "hi": "ऊपरी यमुना नदी बोर्ड ऊपरी यमुना के जल का नियमन और बँटवारा बेसिन राज्यों के बीच करता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns is NOT in the same district as Ateli?",
+       "hi": "अटेली के जिले में कौन-सा कस्बा नहीं है?"
+      },
+      "o": {
+       "en": [
+        "Narnaul",
+        "Kanina",
+        "Hansi",
+        "Nangal Chaudhary"
+       ],
+       "hi": [
+        "नारनौल",
+        "कनीना",
+        "हांसी",
+        "नांगल चौधरी"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Hansi is in a different district; the other three share Ateli's district.",
+       "hi": "हांसी दूसरे जिले में है; शेष तीन अटेली के जिले में हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Chaudhary Devi Lal came from Chautala village in which district of Haryana?",
+       "hi": "चौधरी देवीलाल हरियाणा के किस जिले के चौटाला गाँव से थे?"
+      },
+      "o": {
+       "en": [
+        "Rohtak",
+        "Sonipat",
+        "Bhiwani",
+        "Sirsa"
+       ],
+       "hi": [
+        "रोहतक",
+        "सोनीपत",
+        "भिवानी",
+        "सिरसा"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Devi Lal was born at Chautala in Sirsa district.",
+       "hi": "देवीलाल का जन्म सिरसा जिले के चौटाला में हुआ था।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "haryana-12-2026-12-15",
+    "subject": "haryana",
+    "class": "12",
+    "date": "2026-12-15",
+    "title": {
+     "en": "Test — Class 12",
+     "hi": "टेस्ट — कक्षा 12"
+    },
+    "duration_min": 30,
+    "marks": 25,
+    "questions": [
+     {
+      "q": {
+       "en": "e-Disha centres in Haryana were set up to",
+       "hi": "हरियाणा में ई-दिशा केंद्र किस उद्देश्य से बनाए गए?"
+      },
+      "o": {
+       "en": [
+        "run mobile health camps",
+        "provide a range of government services to citizens at one point",
+        "sell agricultural produce at support prices",
+        "train teachers in computer skills"
+       ],
+       "hi": [
+        "चलित स्वास्थ्य शिविर चलाना",
+        "नागरिकों को एक ही स्थान पर अनेक सरकारी सेवाएँ उपलब्ध कराना",
+        "समर्थन मूल्य पर कृषि उपज बेचना",
+        "शिक्षकों को कंप्यूटर कौशल का प्रशिक्षण देना"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "e-Disha centres act as single-window citizen service centres across Haryana.",
+       "hi": "ई-दिशा केंद्र हरियाणा भर में एकल खिड़की नागरिक सेवा केंद्रों का कार्य करते हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Under which Article can the Punjab and Haryana High Court issue writs for the enforcement of fundamental rights in Haryana?",
+       "hi": "किस अनुच्छेद के अंतर्गत पंजाब एवं हरियाणा उच्च न्यायालय हरियाणा में मूल अधिकारों की प्रवर्तन के लिए रिट जारी कर सकता है?"
+      },
+      "o": {
+       "en": [
+        "Article 226",
+        "Article 32",
+        "Article 227",
+        "Article 235"
+       ],
+       "hi": [
+        "अनुच्छेद 226",
+        "अनुच्छेद 32",
+        "अनुच्छेद 227",
+        "अनुच्छेद 235"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Article 226 gives High Courts the power to issue writs, wider than the Supreme Court's power under Article 32.",
+       "hi": "अनुच्छेद 226 उच्च न्यायालयों को रिट जारी करने की शक्ति देता है, जो अनुच्छेद 32 की शक्ति से व्यापक है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which city is the headquarters of the Karnal division?",
+       "hi": "करनाल मंडल का मुख्यालय कौन-सा शहर है?"
+      },
+      "o": {
+       "en": [
+        "Kaithal",
+        "Kurukshetra",
+        "Panipat",
+        "Karnal"
+       ],
+       "hi": [
+        "कैथल",
+        "कुरुक्षेत्र",
+        "पानीपत",
+        "करनाल"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Karnal city heads the Karnal division.",
+       "hi": "करनाल शहर करनाल मंडल का मुख्यालय है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Kaushalya dam is in which division of Haryana?",
+       "hi": "कौशल्या बांध हरियाणा के किस मंडल में है?"
+      },
+      "o": {
+       "en": [
+        "Karnal",
+        "Ambala",
+        "Hisar",
+        "Faridabad"
+       ],
+       "hi": [
+        "करनाल",
+        "अंबाला",
+        "हिसार",
+        "फरीदाबाद"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Kaushalya dam is in Panchkula district, part of the Ambala division.",
+       "hi": "कौशल्या बांध, पंचकूला जिले में है, जो अंबाला मंडल का भाग है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Sultanpur National Park, a well-known bird habitat, is located in which district of Haryana?",
+       "hi": "प्रसिद्ध पक्षी आवास सुल्तानपुर राष्ट्रीय उद्यान हरियाणा के किस जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Gurugram",
+        "Faridabad",
+        "Rewari",
+        "Palwal"
+       ],
+       "hi": [
+        "गुड़गाँव",
+        "फरीदाबाद",
+        "रेवाड़ी",
+        "पलवल"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Sultanpur National Park and bird sanctuary lie in Gurugram district near the Delhi border.",
+       "hi": "सुल्तानपुर राष्ट्रीय उद्यान और पक्षी अभयारण्य दिल्ली सीमा के निकट गुड़गाँव जिले में है।"
+      }
+     },
+     {
+      "q": {
+       "en": "The Battles of Tarain were fought at Taraori, which is in which district?",
+       "hi": "तराइन के युद्ध तरावड़ी में हुए, जो किस जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Kaithal",
+        "Karnal",
+        "Panipat",
+        "Kurukshetra"
+       ],
+       "hi": [
+        "कैथल",
+        "करनाल",
+        "पानीपत",
+        "कुरुक्षेत्र"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Taraori, the site of the Battles of Tarain, lies in Karnal district.",
+       "hi": "तराइन के युद्धों का स्थल तरावड़ी करनाल जिले में है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Aravalli mining in Haryana has been restricted mainly because the hills",
+       "hi": "हरियाणा में अरावली खनन मुख्यतः इस कारण प्रतिबंधित किया गया क्योंकि ये पहाड़ियाँ"
+      },
+      "o": {
+       "en": [
+        "contain no useful minerals at all",
+        "are entirely inside urban areas",
+        "belong to the central government",
+        "act as a natural barrier and recharge zone for groundwater"
+       ],
+       "hi": [
+        "में कोई उपयोगी खनिज नहीं है",
+        "पूरी तरह शहरी क्षेत्रों में हैं",
+        "केंद्र सरकार की हैं",
+        "भूजल के लिए प्राकृतिक अवरोध और पुनर्भरण क्षेत्र का कार्य करती हैं"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "The Aravallis check desertification, recharge aquifers and hold the region's remaining green cover.",
+       "hi": "अरावली मरुस्थलीकरण रोकती है, जलभृतों का पुनर्भरण करती है और क्षेत्र का शेष हरित आवरण बनाए रखती है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Teej is widely celebrated in Haryana as a festival of?",
+       "hi": "हरियाणा में तीज मुख्य रूप से किस रूप में मनाई जाती है?"
+      },
+      "o": {
+       "en": [
+        "The harvest of wheat",
+        "The new year",
+        "Women and the monsoon",
+        "Brothers and sisters"
+       ],
+       "hi": [
+        "गेहूँ की फसल",
+        "नववर्ष",
+        "महिलाओं और मानसून",
+        "भाई-बहन"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Teej is celebrated by women, welcoming the monsoon.",
+       "hi": "तीज महिलाएँ मानसून के स्वागत में मनाती हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "The Haryana Police Academy, where state police officers are trained, is located at Madhuban in which district?",
+       "hi": "हरियाणा पुलिस अकादमी, जहाँ राज्य के पुलिस अधिकारियों का प्रशिक्षण होता है, किस जिले के मधुबन में है?"
+      },
+      "o": {
+       "en": [
+        "Hisar",
+        "Ambala",
+        "Gurugram",
+        "Karnal"
+       ],
+       "hi": [
+        "हिसार",
+        "अंबाला",
+        "गुड़गाँव",
+        "करनाल"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "The Haryana Police Academy functions at Madhuban in Karnal district.",
+       "hi": "हरियाणा पुलिस अकादमी करनाल जिले के मधुबन में कार्यरत है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Mitathal is in which division of Haryana?",
+       "hi": "मिताथल हरियाणा के किस मंडल में है?"
+      },
+      "o": {
+       "en": [
+        "Faridabad",
+        "Ambala",
+        "Karnal",
+        "Rohtak"
+       ],
+       "hi": [
+        "फरीदाबाद",
+        "अंबाला",
+        "करनाल",
+        "रोहतक"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Mitathal is in Bhiwani district, part of the Rohtak division.",
+       "hi": "मिताथल, भिवानी जिले में है, जो रोहतक मंडल का भाग है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Kundli, an industrial estate developed in Haryana, lies in which district?",
+       "hi": "हरियाणा में विकसित औद्योगिक क्षेत्र कुंडली किस जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Panipat",
+        "Jhajjar",
+        "Palwal",
+        "Sonipat"
+       ],
+       "hi": [
+        "पानीपत",
+        "झज्जर",
+        "पलवल",
+        "सोनीपत"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Kundli is an industrial estate in Sonipat district near the Delhi border.",
+       "hi": "कुंडली दिल्ली सीमा के निकट सोनीपत जिले का औद्योगिक क्षेत्र है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which city is the headquarters of the Rohtak division?",
+       "hi": "रोहतक मंडल का मुख्यालय कौन-सा शहर है?"
+      },
+      "o": {
+       "en": [
+        "Rohtak",
+        "Jhajjar",
+        "Bhiwani",
+        "Sonipat"
+       ],
+       "hi": [
+        "रोहतक",
+        "झज्जर",
+        "भिवानी",
+        "सोनीपत"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Rohtak city heads the Rohtak division.",
+       "hi": "रोहतक शहर रोहतक मंडल का मुख्यालय है।"
+      }
+     },
+     {
+      "q": {
+       "en": "The Haryana Institute of Public Administration, which trains state officials, is located at",
+       "hi": "राज्य के अधिकारियों को प्रशिक्षण देने वाला हरियाणा लोक प्रशासन संस्थान कहाँ स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Kurukshetra",
+        "Gurugram",
+        "Chandigarh",
+        "Panchkula"
+       ],
+       "hi": [
+        "कुरुक्षेत्र",
+        "गुड़गाँव",
+        "चंडीगढ़",
+        "पंचकूला"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "The Haryana Institute of Public Administration is based in Gurugram.",
+       "hi": "हरियाणा लोक प्रशासन संस्थान गुड़गाँव में स्थित है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which department of the Haryana government administers industrial policy and incentives?",
+       "hi": "हरियाणा सरकार का कौन-सा विभाग औद्योगिक नीति और प्रोत्साहन का संचालन करता है?"
+      },
+      "o": {
+       "en": [
+        "Department of Agriculture",
+        "Department of Transport",
+        "Department of Industries and Commerce",
+        "Department of Irrigation"
+       ],
+       "hi": [
+        "कृषि विभाग",
+        "परिवहन विभाग",
+        "उद्योग एवं वाणिज्य विभाग",
+        "सिंचाई विभाग"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "The Industries and Commerce Department frames and implements Haryana's industrial policy.",
+       "hi": "उद्योग एवं वाणिज्य विभाग हरियाणा की औद्योगिक नीति बनाता और लागू करता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "The Lokayukta of Haryana, who inquires into complaints against public functionaries, is appointed by",
+       "hi": "लोक सेवकों के विरुद्ध शिकायतों की जाँच करने वाले हरियाणा के लोकायुक्त की नियुक्ति कौन करता है?"
+      },
+      "o": {
+       "en": [
+        "the Governor of Haryana",
+        "the Chief Justice of India",
+        "the President of India",
+        "the Speaker of the Vidhan Sabha"
+       ],
+       "hi": [
+        "हरियाणा का राज्यपाल",
+        "भारत के मुख्य न्यायाधीश",
+        "भारत के राष्ट्रपति",
+        "विधानसभा अध्यक्ष"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "The Governor appoints the Lokayukta, who investigates allegations of maladministration and corruption.",
+       "hi": "राज्यपाल लोकायुक्त की नियुक्ति करता है, जो कुप्रशासन और भ्रष्टाचार के आरोपों की जाँच करता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Bhima Devi temple is in which division of Haryana?",
+       "hi": "भीमा देवी मंदिर हरियाणा के किस मंडल में है?"
+      },
+      "o": {
+       "en": [
+        "Gurugram",
+        "Hisar",
+        "Ambala",
+        "Karnal"
+       ],
+       "hi": [
+        "गुरुग्राम",
+        "हिसार",
+        "अंबाला",
+        "करनाल"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Bhima Devi temple is in Panchkula district, part of the Ambala division.",
+       "hi": "भीमा देवी मंदिर, पंचकूला जिले में है, जो अंबाला मंडल का भाग है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Dhosi Hill, known for its herbal products, is in which district?",
+       "hi": "जड़ी-बूटी उत्पादों के लिए प्रसिद्ध धोसी पहाड़ी किस जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Mahendragarh",
+        "Gurugram",
+        "Rewari",
+        "Bhiwani"
+       ],
+       "hi": [
+        "महेंद्रगढ़",
+        "गुरुग्राम",
+        "रेवाड़ी",
+        "भिवानी"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Dhosi Hill lies in Mahendragarh district, near the Rajasthan border.",
+       "hi": "धोसी पहाड़ी महेंद्रगढ़ जिले में, राजस्थान सीमा के पास है।"
+      }
+     },
+     {
+      "q": {
+       "en": "The Haryana Vidhan Sabha has how many elected members?",
+       "hi": "हरियाणा विधान सभा में कितने निर्वाचित सदस्य होते हैं?"
+      },
+      "o": {
+       "en": [
+        "90",
+        "80",
+        "100",
+        "70"
+       ],
+       "hi": [
+        "90",
+        "80",
+        "100",
+        "70"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "The Haryana Vidhan Sabha has 90 elected members.",
+       "hi": "हरियाणा विधान सभा में 90 निर्वाचित सदस्य होते हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these districts is in Faridabad division?",
+       "hi": "इनमें से कौन-सा जिला फरीदाबाद मंडल में है?"
+      },
+      "o": {
+       "en": [
+        "Mahendragarh",
+        "Rohtak",
+        "Faridabad",
+        "Jhajjar"
+       ],
+       "hi": [
+        "महेंद्रगढ़",
+        "रोहतक",
+        "फरीदाबाद",
+        "झज्जर"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Faridabad district belongs to the Faridabad division.",
+       "hi": "फरीदाबाद जिला फरीदाबाद मंडल में आता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "The Surajkund International Crafts Mela is organised by?",
+       "hi": "सूरजकुंड अंतरराष्ट्रीय हस्तशिल्प मेला किसके द्वारा आयोजित होता है?"
+      },
+      "o": {
+       "en": [
+        "Ministry of Culture only",
+        "Punjab Tourism",
+        "Delhi Tourism",
+        "Haryana Tourism"
+       ],
+       "hi": [
+        "केवल संस्कृति मंत्रालय",
+        "पंजाब पर्यटन",
+        "दिल्ली पर्यटन",
+        "हरियाणा पर्यटन"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Haryana Tourism organises the annual Surajkund crafts mela.",
+       "hi": "हरियाणा पर्यटन हर वर्ष सूरजकुंड हस्तशिल्प मेले का आयोजन करता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which Haryana city is known as the gateway to Delhi from the north?",
+       "hi": "उत्तर से दिल्ली का प्रवेश द्वार कौन-सा हरियाणवी शहर कहलाता है?"
+      },
+      "o": {
+       "en": [
+        "Jind",
+        "Karnal",
+        "Kundli",
+        "Rohtak"
+       ],
+       "hi": [
+        "जींद",
+        "करनाल",
+        "कुंडली",
+        "रोहतक"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Kundli in Sonipat district lies on the main northern approach to Delhi.",
+       "hi": "सोनीपत जिले का कुंडली दिल्ली के उत्तरी मार्ग पर है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Haryana's sports policy is notable in India for offering which incentive to medal-winning athletes?",
+       "hi": "हरियाणा की खेल नीति भारत में किस प्रोत्साहन के लिए उल्लेखनीय है जो पदक विजेता खिलाड़ियों को दिया जाता है?"
+      },
+      "o": {
+       "en": [
+        "government jobs along with cash awards",
+        "free plots in industrial townships",
+        "lifetime exemption from income tax",
+        "free education for their children in private schools"
+       ],
+       "hi": [
+        "नकद पुरस्कार के साथ सरकारी नौकरी",
+        "औद्योगिक टाउनशिप में मुफ्त भूखंड",
+        "आजीवन आयकर छूट",
+        "उनके बच्चों के लिए निजी स्कूलों में मुफ्त शिक्षा"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Haryana gives cash awards and government jobs to athletes who win medals at major events.",
+       "hi": "हरियाणा बड़े आयोजनों में पदक जीतने वाले खिलाड़ियों को नकद पुरस्कार और सरकारी नौकरी देता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Morni, the hill tract of Haryana with the state's highest ground, lies in which district?",
+       "hi": "हरियाणा का सबसे ऊँचा भूभाग वाला पहाड़ी क्षेत्र मोरनी किस जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Yamunanagar",
+        "Gurugram",
+        "Panchkula",
+        "Ambala"
+       ],
+       "hi": [
+        "यमुनानगर",
+        "गुड़गाँव",
+        "पंचकूला",
+        "अंबाला"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "The Morni hills in Panchkula district form Haryana's only real hill station area.",
+       "hi": "पंचकूला जिले की मोरनी पहाड़ियाँ हरियाणा का एकमात्र वास्तविक पहाड़ी क्षेत्र हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Power distribution in southern Haryana, including Gurugram and Faridabad, is handled by",
+       "hi": "गुड़गाँव और फरीदाबाद सहित दक्षिणी हरियाणा में बिजली वितरण कौन करता है?"
+      },
+      "o": {
+       "en": [
+        "Haryana Vidyut Prasaran Nigam",
+        "Dakshin Haryana Bijli Vitran Nigam",
+        "Uttar Haryana Bijli Vitran Nigam",
+        "Haryana Power Generation Corporation"
+       ],
+       "hi": [
+        "हरियाणा विद्युत प्रसारण निगम",
+        "दक्षिण हरियाणा बिजली वितरण निगम",
+        "उत्तर हरियाणा बिजली वितरण निगम",
+        "हरियाणा विद्युत उत्पादन निगम"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Southern Haryana's distribution company is the Dakshin Haryana Bijli Vitran Nigam.",
+       "hi": "दक्षिणी हरियाणा की वितरण कंपनी दक्षिण हरियाणा बिजली वितरण निगम है।"
+      }
+     },
+     {
+      "q": {
+       "en": "The Supreme Court's 2002 judgment in the SYL matter required which state to complete its portion of the canal?",
+       "hi": "एसवाईएल मामले में उच्चतम न्यायालय के 2002 के निर्णय ने किस राज्य को नहर का अपना भाग पूरा करने का आदेश दिया?"
+      },
+      "o": {
+       "en": [
+        "Himachal Pradesh",
+        "Punjab",
+        "Haryana",
+        "Rajasthan"
+       ],
+       "hi": [
+        "हिमाचल प्रदेश",
+        "पंजाब",
+        "हरियाणा",
+        "राजस्थान"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Haryana's portion of the SYL canal was largely built; the 2002 order pressed Punjab to finish its share.",
+       "hi": "हरियाणा का एसवाईएल नहर का भाग अधिकांशतः बन गया था; 2002 के आदेश ने पंजाब पर अपना हिस्सा पूरा करने का दबाव बनाया।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "haryana-5-2026-12-15",
+    "subject": "haryana",
+    "class": "5",
+    "date": "2026-12-15",
+    "title": {
+     "en": "Test — Class 5",
+     "hi": "टेस्ट — कक्षा 5"
+    },
+    "duration_min": 30,
+    "marks": 25,
+    "questions": [
+     {
+      "q": {
+       "en": "Haryana is a leading producer of which food grain?",
+       "hi": "हरियाणा किस खाद्यान्न का प्रमुख उत्पादक है?"
+      },
+      "o": {
+       "en": [
+        "Coffee",
+        "Wheat",
+        "Tea",
+        "Jute"
+       ],
+       "hi": [
+        "कॉफ़ी",
+        "गेहूँ",
+        "चाय",
+        "जूट"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Wheat is the main food grain grown in Haryana.",
+       "hi": "गेहूँ हरियाणा की मुख्य खाद्य फसल है।"
+      }
+     },
+     {
+      "q": {
+       "en": "What is the total area of Haryana?",
+       "hi": "हरियाणा का कुल क्षेत्रफल कितना है?"
+      },
+      "o": {
+       "en": [
+        "44,212 sq km",
+        "34,212 sq km",
+        "54,212 sq km",
+        "42,212 sq km"
+       ],
+       "hi": [
+        "44,212 वर्ग किमी",
+        "34,212 वर्ग किमी",
+        "54,212 वर्ग किमी",
+        "42,212 वर्ग किमी"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Haryana covers 44,212 sq km, about 1.34 per cent of India's area.",
+       "hi": "हरियाणा का क्षेत्रफल 44,212 वर्ग किमी है, जो भारत के क्षेत्रफल का लगभग 1.34 प्रतिशत है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Kurukshetra University is in which division of Haryana?",
+       "hi": "कुरुक्षेत्र विश्वविद्यालय हरियाणा के किस मंडल में है?"
+      },
+      "o": {
+       "en": [
+        "Hisar",
+        "Rohtak",
+        "Ambala",
+        "Gurugram"
+       ],
+       "hi": [
+        "हिसार",
+        "रोहतक",
+        "अंबाला",
+        "गुरुग्राम"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Kurukshetra University is in Kurukshetra district, part of the Ambala division.",
+       "hi": "कुरुक्षेत्र विश्वविद्यालय, कुरुक्षेत्र जिले में है, जो अंबाला मंडल का भाग है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Who was the first Chief Minister of Haryana?",
+       "hi": "हरियाणा के पहले मुख्यमंत्री कौन थे?"
+      },
+      "o": {
+       "en": [
+        "Bhagwat Dayal Sharma",
+        "Devi Lal",
+        "Bansi Lal",
+        "Rao Birender Singh"
+       ],
+       "hi": [
+        "भगवत दयाल शर्मा",
+        "देवी लाल",
+        "बंसी लाल",
+        "राव बिरेंद्र सिंह"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Bhagwat Dayal Sharma was the first Chief Minister of Haryana.",
+       "hi": "भगवत दयाल शर्मा हरियाणा के पहले मुख्यमंत्री थे।"
+      }
+     },
+     {
+      "q": {
+       "en": "Sarabjot Singh, the Olympic medallist from Haryana, plays which sport?",
+       "hi": "हरियाणा के ओलंपिक पदक विजेता सरबजोत सिंह कौन-सा खेल खेलते हैं?"
+      },
+      "o": {
+       "en": [
+        "Wrestling",
+        "Shooting",
+        "Boxing",
+        "Hockey"
+       ],
+       "hi": [
+        "कुश्ती",
+        "निशानेबाज़ी",
+        "मुक्केबाज़ी",
+        "हॉकी"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Sarabjot Singh is a shooter from Ambala district.",
+       "hi": "सरबजोत सिंह अंबाला जिले के निशानेबाज़ हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "At which place in Kurukshetra did Krishna preach the Bhagavad Gita?",
+       "hi": "कुरुक्षेत्र में किस स्थान पर श्रीकृष्ण ने भगवद्गीता का उपदेश दिया था?"
+      },
+      "o": {
+       "en": [
+        "Brahma Sarovar",
+        "Pehowa",
+        "Thanesar",
+        "Jyotisar"
+       ],
+       "hi": [
+        "ब्रह्म सरोवर",
+        "पेहोवा",
+        "थानेसर",
+        "ज्योतिसर"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "The Gita is believed to have been preached at Jyotisar.",
+       "hi": "माना जाता है कि गीता का उपदेश ज्योतिसर में दिया गया था।"
+      }
+     },
+     {
+      "q": {
+       "en": "Ambala is well known for making which goods?",
+       "hi": "अंबाला किन वस्तुओं के निर्माण के लिए प्रसिद्ध है?"
+      },
+      "o": {
+       "en": [
+        "Woollen shawls",
+        "Glass bangles",
+        "Scientific instruments",
+        "Silk sarees"
+       ],
+       "hi": [
+        "ऊनी शॉल",
+        "काँच की चूड़ियाँ",
+        "वैज्ञानिक उपकरण",
+        "रेशमी साड़ियाँ"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Ambala is famous for scientific and surgical instruments.",
+       "hi": "अंबाला वैज्ञानिक और सर्जिकल उपकरणों के लिए प्रसिद्ध है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Maharshi Dayanand University is located at?",
+       "hi": "महर्षि दयानंद विश्वविद्यालय कहाँ है?"
+      },
+      "o": {
+       "en": [
+        "Rewari",
+        "Rohtak",
+        "Sonipat",
+        "Hisar"
+       ],
+       "hi": [
+        "रेवाड़ी",
+        "रोहतक",
+        "सोनीपत",
+        "हिसार"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Maharshi Dayanand University is in Rohtak.",
+       "hi": "महर्षि दयानंद विश्वविद्यालय रोहतक में है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Murrah, famous in Haryana, is a breed of?",
+       "hi": "हरियाणा में प्रसिद्ध मुर्रा किसकी नस्ल है?"
+      },
+      "o": {
+       "en": [
+        "Horse",
+        "Buffalo",
+        "Cow",
+        "Goat"
+       ],
+       "hi": [
+        "घोड़ा",
+        "भैंस",
+        "गाय",
+        "बकरी"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Murrah is a well known buffalo breed associated with Hisar.",
+       "hi": "मुर्रा भैंस की प्रसिद्ध नस्ल है जो हिसार से जुड़ी है।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district is Ballabgarh located?",
+       "hi": "बल्लभगढ़ किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Faridabad",
+        "Jhajjar",
+        "Bhiwani",
+        "Mahendragarh"
+       ],
+       "hi": [
+        "फरीदाबाद",
+        "झज्जर",
+        "भिवानी",
+        "महेंद्रगढ़"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Ballabgarh is a town of Faridabad district.",
+       "hi": "बल्लभगढ़, फरीदाबाद जिले का कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "The Sutlej-Yamuna Link canal is meant to bring water to Haryana from which river?",
+       "hi": "सतलुज-यमुना लिंक नहर हरियाणा को किस नदी से पानी पहुँचाने के लिए बनी है?"
+      },
+      "o": {
+       "en": [
+        "Yamuna",
+        "Ravi",
+        "Sutlej",
+        "Ghaggar"
+       ],
+       "hi": [
+        "यमुना",
+        "रावी",
+        "सतलुज",
+        "घग्गर"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "The SYL canal was planned to carry Sutlej water to Haryana.",
+       "hi": "एसवाईएल नहर सतलुज का पानी हरियाणा तक लाने के लिए बनाई गई थी।"
+      }
+     },
+     {
+      "q": {
+       "en": "Kalesar National Park is known for forests of which tree?",
+       "hi": "कालेसर राष्ट्रीय उद्यान किस वृक्ष के वनों के लिए जाना जाता है?"
+      },
+      "o": {
+       "en": [
+        "Sal",
+        "Deodar",
+        "Teak",
+        "Sandalwood"
+       ],
+       "hi": [
+        "साल",
+        "देवदार",
+        "सागौन",
+        "चंदन"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Kalesar has Haryana's well-known sal forests.",
+       "hi": "कालेसर में हरियाणा के प्रसिद्ध साल के वन हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district is Jhajjar located?",
+       "hi": "झज्जर किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Mahendragarh",
+        "Jhajjar",
+        "Kurukshetra",
+        "Sirsa"
+       ],
+       "hi": [
+        "महेंद्रगढ़",
+        "झज्जर",
+        "कुरुक्षेत्र",
+        "सिरसा"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Jhajjar is a town of Jhajjar district.",
+       "hi": "झज्जर, झज्जर जिले का कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Hansi, an ancient town, is in which district?",
+       "hi": "प्राचीन कस्बा हांसी किस जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Hisar",
+        "Jind",
+        "Bhiwani",
+        "Rohtak"
+       ],
+       "hi": [
+        "हिसार",
+        "जींद",
+        "भिवानी",
+        "रोहतक"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Hansi is a historic town of Hisar district.",
+       "hi": "हांसी हिसार जिले का ऐतिहासिक कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these lakes is in Haryana?",
+       "hi": "इनमें से कौन-सी झील हरियाणा में है?"
+      },
+      "o": {
+       "en": [
+        "Chilika",
+        "Loktak",
+        "Wular",
+        "Surajkund"
+       ],
+       "hi": [
+        "चिल्का",
+        "लोकतक",
+        "वुलर",
+        "सूरजकुंड"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Surajkund lake is in Faridabad district of Haryana.",
+       "hi": "सूरजकुंड झील हरियाणा के फरीदाबाद जिले में है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Haryana's state animal, the blackbuck, is known in Hindi as?",
+       "hi": "हरियाणा का राज्य पशु काला हिरण हिंदी में किस नाम से जाना जाता है?"
+      },
+      "o": {
+       "en": [
+        "Nilgai",
+        "Chital",
+        "Krishnamrig",
+        "Sambhar"
+       ],
+       "hi": [
+        "नीलगाय",
+        "चीतल",
+        "कृष्णमृग",
+        "सांभर"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "The blackbuck is called krishnamrig in Hindi.",
+       "hi": "काले हिरण को हिंदी में कृष्णमृग कहते हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which is the only hill station of Haryana?",
+       "hi": "हरियाणा का एकमात्र पर्वतीय स्थल कौन-सा है?"
+      },
+      "o": {
+       "en": [
+        "Shimla",
+        "Mussoorie",
+        "Mount Abu",
+        "Morni"
+       ],
+       "hi": [
+        "शिमला",
+        "मसूरी",
+        "माउंट आबू",
+        "मोरनी"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Morni, in the Morni Hills, is Haryana's hill station.",
+       "hi": "मोरनी पहाड़ियों में बसा मोरनी हरियाणा का पर्वतीय स्थल है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Hansi falls in which division of Haryana?",
+       "hi": "हांसी हरियाणा के किस मंडल में आता है?"
+      },
+      "o": {
+       "en": [
+        "Ambala",
+        "Rohtak",
+        "Gurugram",
+        "Hisar"
+       ],
+       "hi": [
+        "अंबाला",
+        "रोहतक",
+        "गुरुग्राम",
+        "हिसार"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Hansi is in Hisar district, which belongs to the Hisar division.",
+       "hi": "हांसी, हिसार जिले में है, जो हिसार मंडल में आता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Maruti Suzuki set up its first car plant in India in which Haryana city?",
+       "hi": "मारुति सुजुकी ने भारत में अपना पहला कार संयंत्र हरियाणा के किस शहर में लगाया?"
+      },
+      "o": {
+       "en": [
+        "Faridabad",
+        "Panipat",
+        "Gurugram",
+        "Ambala"
+       ],
+       "hi": [
+        "फरीदाबाद",
+        "पानीपत",
+        "गुरुग्राम",
+        "अंबाला"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Maruti's first plant was set up at Gurugram.",
+       "hi": "मारुति का पहला संयंत्र गुरुग्राम में लगा था।"
+      }
+     },
+     {
+      "q": {
+       "en": "Badkhal Lake is in which Haryana city?",
+       "hi": "बड़खल झील हरियाणा के किस शहर में है?"
+      },
+      "o": {
+       "en": [
+        "Sonipat",
+        "Rewari",
+        "Kaithal",
+        "Faridabad"
+       ],
+       "hi": [
+        "सोनीपत",
+        "रेवाड़ी",
+        "कैथल",
+        "फरीदाबाद"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Badkhal Lake is a well-known spot in Faridabad.",
+       "hi": "बड़खल झील फरीदाबाद का प्रसिद्ध स्थल है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which company's car plant at Gurugram is one of India's largest?",
+       "hi": "गुरुग्राम में किस कंपनी का कार संयंत्र भारत के सबसे बड़े संयंत्रों में है?"
+      },
+      "o": {
+       "en": [
+        "Maruti Suzuki",
+        "Tata Motors",
+        "Honda",
+        "Hyundai"
+       ],
+       "hi": [
+        "मारुति सुजुकी",
+        "टाटा मोटर्स",
+        "होंडा",
+        "हुंडई"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Maruti Suzuki's plant at Gurugram is a landmark of Haryana's industry.",
+       "hi": "गुरुग्राम में मारुति सुजुकी का संयंत्र हरियाणा के उद्योग की पहचान है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which is the state bird of Haryana?",
+       "hi": "हरियाणा का राज्य पक्षी कौन-सा है?"
+      },
+      "o": {
+       "en": [
+        "Black francolin (Kala Teetar)",
+        "Grey partridge",
+        "House sparrow",
+        "Peacock"
+       ],
+       "hi": [
+        "काला तीतर",
+        "सफेद तीतर",
+        "गौरैया",
+        "मोर"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "The black francolin, called Kala Teetar in Hindi, is the state bird of Haryana.",
+       "hi": "काला तीतर हरियाणा का राज्य पक्षी है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Banawali, a Harappan site, is in which district?",
+       "hi": "बनावली, एक हड़प्पाकालीन स्थल, किस जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Hisar",
+        "Fatehabad",
+        "Jind",
+        "Sirsa"
+       ],
+       "hi": [
+        "हिसार",
+        "फतेहाबाद",
+        "जींद",
+        "सिरसा"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Banawali is in Fatehabad district.",
+       "hi": "बनावली फतेहाबाद जिले में है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Thanesar town is in which district?",
+       "hi": "थानेसर कस्बा किस जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Karnal",
+        "Jind",
+        "Kaithal",
+        "Kurukshetra"
+       ],
+       "hi": [
+        "करनाल",
+        "जींद",
+        "कैथल",
+        "कुरुक्षेत्र"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Thanesar lies in Kurukshetra district.",
+       "hi": "थानेसर कुरुक्षेत्र जिले में है।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district is Sohna located?",
+       "hi": "सोहना किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Charkhi Dadri",
+        "Ambala",
+        "Gurugram",
+        "Fatehabad"
+       ],
+       "hi": [
+        "चरखी दादरी",
+        "अंबाला",
+        "गुरुग्राम",
+        "फतेहाबाद"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Sohna is a town of Gurugram district.",
+       "hi": "सोहना, गुरुग्राम जिले का कस्बा है।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "haryana-6-2026-12-15",
+    "subject": "haryana",
+    "class": "6",
+    "date": "2026-12-15",
+    "title": {
+     "en": "Test — Class 6",
+     "hi": "टेस्ट — कक्षा 6"
+    },
+    "duration_min": 30,
+    "marks": 25,
+    "questions": [
+     {
+      "q": {
+       "en": "National Institute of Technology is in which division of Haryana?",
+       "hi": "राष्ट्रीय प्रौद्योगिकी संस्थान हरियाणा के किस मंडल में है?"
+      },
+      "o": {
+       "en": [
+        "Karnal",
+        "Gurugram",
+        "Rohtak",
+        "Ambala"
+       ],
+       "hi": [
+        "करनाल",
+        "गुरुग्राम",
+        "रोहतक",
+        "अंबाला"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "National Institute of Technology is in Kurukshetra district, part of the Ambala division.",
+       "hi": "राष्ट्रीय प्रौद्योगिकी संस्थान, कुरुक्षेत्र जिले में है, जो अंबाला मंडल का भाग है।"
+      }
+     },
+     {
+      "q": {
+       "en": "The Sahibi, a seasonal river of Haryana, flows through which districts?",
+       "hi": "हरियाणा की मौसमी नदी साहिबी किन जिलों से बहती है?"
+      },
+      "o": {
+       "en": [
+        "Sirsa and Fatehabad",
+        "Rewari and Gurugram",
+        "Karnal and Panipat",
+        "Ambala and Yamunanagar"
+       ],
+       "hi": [
+        "सिरसा और फतेहाबाद",
+        "रेवाड़ी और गुरुग्राम",
+        "करनाल और पानीपत",
+        "अंबाला और यमुनानगर"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "The Sahibi flows through the Rewari and Gurugram region.",
+       "hi": "साहिबी रेवाड़ी और गुरुग्राम क्षेत्र से बहती है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Tohana town is in which district?",
+       "hi": "टोहाना कस्बा किस जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Fatehabad",
+        "Sirsa",
+        "Hisar",
+        "Jind"
+       ],
+       "hi": [
+        "फतेहाबाद",
+        "सिरसा",
+        "हिसार",
+        "जींद"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Tohana lies in Fatehabad district.",
+       "hi": "टोहाना फतेहाबाद जिले में है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Haryana's state bird is known in Hindi by which name?",
+       "hi": "हरियाणा का राज्य पक्षी हिंदी में किस नाम से जाना जाता है?"
+      },
+      "o": {
+       "en": [
+        "Mor",
+        "Kabootar",
+        "Chidiya",
+        "Kala teetar"
+       ],
+       "hi": [
+        "मोर",
+        "कबूतर",
+        "चिड़िया",
+        "काला तीतर"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "The black francolin is called kala teetar in Hindi.",
+       "hi": "ब्लैक फ्रैंकोलिन को हिंदी में काला तीतर कहते हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Yamunanagar falls in which division of Haryana?",
+       "hi": "यमुनानगर हरियाणा के किस मंडल में आता है?"
+      },
+      "o": {
+       "en": [
+        "Rohtak",
+        "Karnal",
+        "Ambala",
+        "Hisar"
+       ],
+       "hi": [
+        "रोहतक",
+        "करनाल",
+        "अंबाला",
+        "हिसार"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Yamunanagar is in Yamunanagar district, which belongs to the Ambala division.",
+       "hi": "यमुनानगर, यमुनानगर जिले में है, जो अंबाला मंडल में आता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Haryana's state animal, the blackbuck, is a type of which animal?",
+       "hi": "हरियाणा का राज्य पशु काला हिरण किस प्रकार का पशु है?"
+      },
+      "o": {
+       "en": [
+        "Antelope",
+        "Bear",
+        "Fox",
+        "Wild boar"
+       ],
+       "hi": [
+        "मृग",
+        "भालू",
+        "लोमड़ी",
+        "जंगली सूअर"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "The blackbuck is an antelope of the open plains.",
+       "hi": "काला हिरण खुले मैदानों में रहने वाला मृग है।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district is Kalesar National Park, the national park, located?",
+       "hi": "कालेसर राष्ट्रीय उद्यान (राष्ट्रीय उद्यान) किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Jind",
+        "Karnal",
+        "Mahendragarh",
+        "Yamunanagar"
+       ],
+       "hi": [
+        "जींद",
+        "करनाल",
+        "महेंद्रगढ़",
+        "यमुनानगर"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Kalesar National Park is in Yamunanagar district.",
+       "hi": "कालेसर राष्ट्रीय उद्यान, यमुनानगर जिले में है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in Yamunanagar district?",
+       "hi": "इनमें से कौन-सा कस्बा यमुनानगर जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Sadhaura",
+        "Ambala",
+        "Karnal",
+        "Gurugram"
+       ],
+       "hi": [
+        "साधौरा",
+        "अंबाला",
+        "करनाल",
+        "गुरुग्राम"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Sadhaura is a town of Yamunanagar district.",
+       "hi": "साधौरा, यमुनानगर जिले का कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in Hisar district?",
+       "hi": "इनमें से कौन-सा कस्बा हिसार जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Hansi",
+        "Ambala",
+        "Karnal",
+        "Rohtak"
+       ],
+       "hi": [
+        "हांसी",
+        "अंबाला",
+        "करनाल",
+        "रोहतक"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Hansi is a town of Hisar district.",
+       "hi": "हांसी, हिसार जिले का कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Chaudhary Devi Lal became Deputy Prime Minister of India in which year?",
+       "hi": "चौधरी देवी लाल भारत के उपप्रधानमंत्री किस वर्ष बने?"
+      },
+      "o": {
+       "en": [
+        "1977",
+        "1989",
+        "1996",
+        "2004"
+       ],
+       "hi": [
+        "1977",
+        "1989",
+        "1996",
+        "2004"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Devi Lal of Haryana became Deputy Prime Minister in 1989.",
+       "hi": "हरियाणा के देवी लाल 1989 में उपप्रधानमंत्री बने।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in Gurugram district?",
+       "hi": "इनमें से कौन-सा कस्बा गुरुग्राम जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Faridabad",
+        "Ambala",
+        "Manesar",
+        "Gurugram"
+       ],
+       "hi": [
+        "फरीदाबाद",
+        "अंबाला",
+        "मानेसर",
+        "गुरुग्राम"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Manesar is a town of Gurugram district.",
+       "hi": "मानेसर, गुरुग्राम जिले का कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "The Central University of Haryana is located in which district?",
+       "hi": "हरियाणा केंद्रीय विश्वविद्यालय किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Mahendragarh",
+        "Bhiwani",
+        "Rewari",
+        "Nuh"
+       ],
+       "hi": [
+        "महेंद्रगढ़",
+        "भिवानी",
+        "रेवाड़ी",
+        "नूह"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "The Central University of Haryana is at Jant-Pali in Mahendragarh district.",
+       "hi": "हरियाणा केंद्रीय विश्वविद्यालय महेंद्रगढ़ जिले के जंत-पाली में है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Morni falls in which division of Haryana?",
+       "hi": "मोरनी हरियाणा के किस मंडल में आता है?"
+      },
+      "o": {
+       "en": [
+        "Faridabad",
+        "Karnal",
+        "Gurugram",
+        "Ambala"
+       ],
+       "hi": [
+        "फरीदाबाद",
+        "करनाल",
+        "गुरुग्राम",
+        "अंबाला"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Morni is in Panchkula district, which belongs to the Ambala division.",
+       "hi": "मोरनी, पंचकूला जिले में है, जो अंबाला मंडल में आता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district is Morni Hills, the hill station, located?",
+       "hi": "मोरनी पहाड़ियाँ (पर्वतीय स्थल) किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Rohtak",
+        "Mahendragarh",
+        "Palwal",
+        "Panchkula"
+       ],
+       "hi": [
+        "रोहतक",
+        "महेंद्रगढ़",
+        "पलवल",
+        "पंचकूला"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Morni Hills is in Panchkula district.",
+       "hi": "मोरनी पहाड़ियाँ, पंचकूला जिले में है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in the same district as Narnaul?",
+       "hi": "नारनौल के समान जिले में कौन-सा कस्बा है?"
+      },
+      "o": {
+       "en": [
+        "Mahendragarh",
+        "Pinjore",
+        "Gharaunda",
+        "Hathin"
+       ],
+       "hi": [
+        "महेंद्रगढ़",
+        "पिंजौर",
+        "घरौंडा",
+        "हथीन"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Narnaul and Mahendragarh are both towns of Mahendragarh district.",
+       "hi": "नारनौल और महेंद्रगढ़ दोनों महेंद्रगढ़ जिले के कस्बे हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Chaudhary Devi Lal University is located in which city?",
+       "hi": "चौधरी देवी लाल विश्वविद्यालय किस शहर में है?"
+      },
+      "o": {
+       "en": [
+        "Hisar",
+        "Sirsa",
+        "Rohtak",
+        "Jind"
+       ],
+       "hi": [
+        "हिसार",
+        "सिरसा",
+        "रोहतक",
+        "जींद"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Chaudhary Devi Lal University is in Sirsa.",
+       "hi": "चौधरी देवी लाल विश्वविद्यालय सिरसा में है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Haryana's rain is brought mainly by which monsoon?",
+       "hi": "हरियाणा में वर्षा मुख्य रूप से किस मानसून से होती है?"
+      },
+      "o": {
+       "en": [
+        "South-west monsoon",
+        "North-east monsoon",
+        "Western disturbance",
+        "Retreating monsoon"
+       ],
+       "hi": [
+        "दक्षिण-पश्चिमी मानसून",
+        "उत्तर-पूर्वी मानसून",
+        "पश्चिमी विक्षोभ",
+        "लौटता मानसून"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "The south-west monsoon brings most of Haryana's rain.",
+       "hi": "हरियाणा की अधिकांश वर्षा दक्षिण-पश्चिमी मानसून से होती है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Panipat battlefield is in which division of Haryana?",
+       "hi": "पानीपत का युद्धक्षेत्र हरियाणा के किस मंडल में है?"
+      },
+      "o": {
+       "en": [
+        "Gurugram",
+        "Ambala",
+        "Karnal",
+        "Faridabad"
+       ],
+       "hi": [
+        "गुरुग्राम",
+        "अंबाला",
+        "करनाल",
+        "फरीदाबाद"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Panipat battlefield is in Panipat district, part of the Karnal division.",
+       "hi": "पानीपत का युद्धक्षेत्र, पानीपत जिले में है, जो करनाल मंडल का भाग है।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district is National Institute of Technology, the institute, located?",
+       "hi": "राष्ट्रीय प्रौद्योगिकी संस्थान (संस्थान) किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Karnal",
+        "Kurukshetra",
+        "Fatehabad",
+        "Hisar"
+       ],
+       "hi": [
+        "करनाल",
+        "कुरुक्षेत्र",
+        "फतेहाबाद",
+        "हिसार"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "National Institute of Technology is in Kurukshetra district.",
+       "hi": "राष्ट्रीय प्रौद्योगिकी संस्थान, कुरुक्षेत्र जिले में है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in the same district as Hansi?",
+       "hi": "हांसी के समान जिले में कौन-सा कस्बा है?"
+      },
+      "o": {
+       "en": [
+        "Nangal Chaudhary",
+        "Bahadurgarh",
+        "Uklana",
+        "Morni"
+       ],
+       "hi": [
+        "नांगल चौधरी",
+        "बहादुरगढ़",
+        "उकलाना",
+        "मोरनी"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Hansi and Uklana are both towns of Hisar district.",
+       "hi": "हांसी और उकलाना दोनों हिसार जिले के कस्बे हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Pataudi town is in which district of Haryana?",
+       "hi": "पटौदी कस्बा हरियाणा के किस जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Rewari",
+        "Nuh",
+        "Gurugram",
+        "Palwal"
+       ],
+       "hi": [
+        "रेवाड़ी",
+        "नूह",
+        "गुरुग्राम",
+        "पलवल"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Pataudi lies in Gurugram district.",
+       "hi": "पटौदी गुरुग्राम जिले में है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in Mahendragarh district?",
+       "hi": "इनमें से कौन-सा कस्बा महेंद्रगढ़ जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Karnal",
+        "Ateli",
+        "Gurugram",
+        "Ambala"
+       ],
+       "hi": [
+        "करनाल",
+        "अटेली",
+        "गुरुग्राम",
+        "अंबाला"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Ateli is a town of Mahendragarh district.",
+       "hi": "अटेली, महेंद्रगढ़ जिले का कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Motilal Nehru School of Sports is in which division of Haryana?",
+       "hi": "मोतीलाल नेहरू स्कूल ऑफ स्पोर्ट्स हरियाणा के किस मंडल में है?"
+      },
+      "o": {
+       "en": [
+        "Faridabad",
+        "Hisar",
+        "Rohtak",
+        "Gurugram"
+       ],
+       "hi": [
+        "फरीदाबाद",
+        "हिसार",
+        "रोहतक",
+        "गुरुग्राम"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Motilal Nehru School of Sports is in Sonipat district, part of the Rohtak division.",
+       "hi": "मोतीलाल नेहरू स्कूल ऑफ स्पोर्ट्स, सोनीपत जिले में है, जो रोहतक मंडल का भाग है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in the same district as Panchkula?",
+       "hi": "पंचकूला के समान जिले में कौन-सा कस्बा है?"
+      },
+      "o": {
+       "en": [
+        "Nuh",
+        "Kalka",
+        "Bapoli",
+        "Gohana"
+       ],
+       "hi": [
+        "नूह",
+        "कालका",
+        "बापोली",
+        "गोहाना"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Panchkula and Kalka are both towns of Panchkula district.",
+       "hi": "पंचकूला और कालका दोनों पंचकूला जिले के कस्बे हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in Palwal district?",
+       "hi": "इनमें से कौन-सा कस्बा पलवल जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Rohtak",
+        "Karnal",
+        "Gurugram",
+        "Palwal"
+       ],
+       "hi": [
+        "रोहतक",
+        "करनाल",
+        "गुरुग्राम",
+        "पलवल"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Palwal is a town of Palwal district.",
+       "hi": "पलवल, पलवल जिले का कस्बा है।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "haryana-7-2026-12-15",
+    "subject": "haryana",
+    "class": "7",
+    "date": "2026-12-15",
+    "title": {
+     "en": "Test — Class 7",
+     "hi": "टेस्ट — कक्षा 7"
+    },
+    "duration_min": 30,
+    "marks": 25,
+    "questions": [
+     {
+      "q": {
+       "en": "What is the headquarters of Kaithal district?",
+       "hi": "कैथल जिले का मुख्यालय क्या है?"
+      },
+      "o": {
+       "en": [
+        "Palwal",
+        "Fatehabad",
+        "Panchkula",
+        "Kaithal"
+       ],
+       "hi": [
+        "पलवल",
+        "फतेहाबाद",
+        "पंचकूला",
+        "कैथल"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "The headquarters of Kaithal district is Kaithal.",
+       "hi": "कैथल जिले का मुख्यालय कैथल है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Tilyar Lake, a well known picnic spot with a mini zoo, is in",
+       "hi": "प्रसिद्ध पिकनिक स्थल और मिनी चिड़ियाघर वाली तिलियार झील कहाँ है?"
+      },
+      "o": {
+       "en": [
+        "Rohtak",
+        "Karnal",
+        "Ambala",
+        "Narnaul"
+       ],
+       "hi": [
+        "रोहतक",
+        "करनाल",
+        "अंबाला",
+        "नारनौल"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Tilyar Lake lies on the Rohtak side of the Delhi-Rohtak road.",
+       "hi": "तिलियार झील दिल्ली-रोहतक मार्ग पर रोहतक के पास है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Rohtak district comes under which division of Haryana?",
+       "hi": "रोहतक जिला हरियाणा के किस मंडल में आता है?"
+      },
+      "o": {
+       "en": [
+        "Rohtak",
+        "Ambala",
+        "Faridabad",
+        "Gurugram"
+       ],
+       "hi": [
+        "रोहतक",
+        "अंबाला",
+        "फरीदाबाद",
+        "गुरुग्राम"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Rohtak district is part of the Rohtak division.",
+       "hi": "रोहतक जिला रोहतक मंडल का भाग है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Tilyar Lake is located in which city?",
+       "hi": "तिलियर झील किस शहर में है?"
+      },
+      "o": {
+       "en": [
+        "Karnal",
+        "Panipat",
+        "Rohtak",
+        "Hisar"
+       ],
+       "hi": [
+        "करनाल",
+        "पानीपत",
+        "रोहतक",
+        "हिसार"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Tilyar Lake is in Rohtak city.",
+       "hi": "तिलियर झील रोहतक शहर में है।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district of Haryana is Adampur located?",
+       "hi": "आदमपुर हरियाणा के किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Kurukshetra",
+        "Panipat",
+        "Hisar",
+        "Yamunanagar"
+       ],
+       "hi": [
+        "कुरुक्षेत्र",
+        "पानीपत",
+        "हिसार",
+        "यमुनानगर"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Adampur is a town in Hisar district.",
+       "hi": "आदमपुर हिसार जिले का एक कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Agroha, an ancient site, is in which district?",
+       "hi": "अग्रोहा नामक प्राचीन स्थल किस जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Bhiwani",
+        "Fatehabad",
+        "Mahendragarh",
+        "Hisar"
+       ],
+       "hi": [
+        "भिवानी",
+        "फतेहाबाद",
+        "महेंद्रगढ़",
+        "हिसार"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Agroha, in Hisar district, is the ancient site linked with the Agrawal community.",
+       "hi": "अग्रोहा हिसार जिले का प्राचीन स्थल है, जो अग्रवाल समुदाय से जुड़ा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Haryanvi is written in which script?",
+       "hi": "हरियाणवी किस लिपि में लिखी जाती है?"
+      },
+      "o": {
+       "en": [
+        "Gurmukhi",
+        "Devanagari",
+        "Urdu",
+        "Bengali"
+       ],
+       "hi": [
+        "गुरमुखी",
+        "देवनागरी",
+        "उर्दू",
+        "बंगाली"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Haryanvi is written in the Devanagari script.",
+       "hi": "हरियाणवी देवनागरी लिपि में लिखी जाती है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Kalpana Chawla was born in which Haryana city?",
+       "hi": "कल्पना चावला का जन्म हरियाणा के किस नगर में हुआ था?"
+      },
+      "o": {
+       "en": [
+        "Ambala",
+        "Hisar",
+        "Rohtak",
+        "Karnal"
+       ],
+       "hi": [
+        "अंबाला",
+        "हिसार",
+        "रोहतक",
+        "करनाल"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Kalpana Chawla, the astronaut, was born at Karnal in 1962.",
+       "hi": "अंतरिक्ष यात्री कल्पना चावला का जन्म 1962 में करनाल में हुआ था।"
+      }
+     },
+     {
+      "q": {
+       "en": "Thanesar was the capital of which ruler?",
+       "hi": "थानेसर किस शासक की राजधानी था?"
+      },
+      "o": {
+       "en": [
+        "Ashoka",
+        "Harshavardhana",
+        "Kanishka",
+        "Samudragupta"
+       ],
+       "hi": [
+        "अशोक",
+        "हर्षवर्धन",
+        "कनिष्क",
+        "समुद्रगुप्त"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Harsha ruled in the seventh century from Thanesar before moving his capital to Kanauj.",
+       "hi": "हर्ष सातवीं शताब्दी में थानेसर से शासन करते थे, बाद में राजधानी कन्नौज ले गए।"
+      }
+     },
+     {
+      "q": {
+       "en": "What is the traditional dress of Haryanvi women?",
+       "hi": "हरियाणवी महिलाओं की पारंपरिक वेशभूषा क्या है?"
+      },
+      "o": {
+       "en": [
+        "Saree",
+        "Salwar and kameez",
+        "Ghagra and choli",
+        "Kurti and pyjama"
+       ],
+       "hi": [
+        "साड़ी",
+        "सलवार और कमीज",
+        "घाघरा और चोली",
+        "कुर्ती और पाजामा"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Haryanvi women traditionally wear a ghagra with a choli and a chunni.",
+       "hi": "हरियाणवी महिलाएँ पारंपरिक रूप से घाघरा, चोली और चुन्नी पहनती हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district of Haryana is Uklana located?",
+       "hi": "उकलाना हरियाणा के किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Hisar",
+        "Nuh",
+        "Rohtak",
+        "Bhiwani"
+       ],
+       "hi": [
+        "हिसार",
+        "नूंह",
+        "रोहतक",
+        "भिवानी"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Uklana is a town in Hisar district.",
+       "hi": "उकलाना हिसार जिले का एक कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "At Jyotisar, Krishna is believed to have delivered the sermon of which text?",
+       "hi": "ज्योतिसर में कृष्ण ने किस ग्रंथ का उपदेश दिया माना जाता है?"
+      },
+      "o": {
+       "en": [
+        "Bhagavad Gita",
+        "Ramayana",
+        "The Vedas",
+        "The Puranas"
+       ],
+       "hi": [
+        "भगवद्गीता",
+        "रामायण",
+        "वेद",
+        "पुराण"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Jyotisar, near Kurukshetra, is the spot where Krishna is said to have preached the Gita to Arjuna.",
+       "hi": "ज्योतिसर में कृष्ण ने अर्जुन को गीता का उपदेश दिया माना जाता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Damdama Lake is in which district?",
+       "hi": "दमदमा झील किस जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Faridabad",
+        "Palwal",
+        "Nuh",
+        "Gurugram"
+       ],
+       "hi": [
+        "फरीदाबाद",
+        "पलवल",
+        "नूह",
+        "गुरुग्राम"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Damdama Lake, a reservoir in the Aravalli hills, is in Gurugram district.",
+       "hi": "अरावली में बनी दमदमा झील गुरुग्राम जिले में है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Brahma Sarovar, a sacred tank, is in which city?",
+       "hi": "पवित्र सरोवर ब्रह्म सरोवर किस शहर में है?"
+      },
+      "o": {
+       "en": [
+        "Thanesar",
+        "Kurukshetra",
+        "Karnal",
+        "Pehowa"
+       ],
+       "hi": [
+        "थानेसर",
+        "कुरुक्षेत्र",
+        "करनाल",
+        "पेहोवा"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Brahma Sarovar is the great sacred tank at Kurukshetra.",
+       "hi": "ब्रह्म सरोवर कुरुक्षेत्र का विशाल पवित्र सरोवर है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Kurukshetra district comes under which division of Haryana?",
+       "hi": "कुरुक्षेत्र जिला हरियाणा के किस मंडल में आता है?"
+      },
+      "o": {
+       "en": [
+        "Gurugram",
+        "Rohtak",
+        "Ambala",
+        "Faridabad"
+       ],
+       "hi": [
+        "गुरुग्राम",
+        "रोहतक",
+        "अंबाला",
+        "फरीदाबाद"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Kurukshetra district is part of the Ambala division.",
+       "hi": "कुरुक्षेत्र जिला अंबाला मंडल का भाग है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Tohana is in which district?",
+       "hi": "टोहाना किस जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Sirsa",
+        "Hisar",
+        "Jind",
+        "Fatehabad"
+       ],
+       "hi": [
+        "सिरसा",
+        "हिसार",
+        "जींद",
+        "फतेहाबाद"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Tohana is a town of Fatehabad district.",
+       "hi": "टोहाना फतेहाबाद जिले का नगर है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Gurgaon city was renamed as?",
+       "hi": "गुड़गाँव शहर का नया नाम क्या रखा गया?"
+      },
+      "o": {
+       "en": [
+        "Gurugram",
+        "Gurudham",
+        "Gurgaon Nagar",
+        "Gurupura"
+       ],
+       "hi": [
+        "गुरुग्राम",
+        "गुरुधाम",
+        "गुड़गाँव नगर",
+        "गुरुपुरा"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Gurgaon was officially renamed Gurugram in 2016.",
+       "hi": "2016 में गुड़गाँव का नाम आधिकारिक रूप से गुरुग्राम कर दिया गया।"
+      }
+     },
+     {
+      "q": {
+       "en": "Bahadurgarh is in which district?",
+       "hi": "बहादुरगढ़ किस जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Jhajjar",
+        "Rohtak",
+        "Sonipat",
+        "Gurugram"
+       ],
+       "hi": [
+        "झज्जर",
+        "रोहतक",
+        "सोनीपत",
+        "गुरुग्राम"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Bahadurgarh, an industrial town, lies in Jhajjar district.",
+       "hi": "औद्योगिक नगर बहादुरगढ़ झज्जर जिले में है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Mahendragarh district comes under which division of Haryana?",
+       "hi": "महेंद्रगढ़ जिला हरियाणा के किस मंडल में आता है?"
+      },
+      "o": {
+       "en": [
+        "Ambala",
+        "Gurugram",
+        "Faridabad",
+        "Karnal"
+       ],
+       "hi": [
+        "अंबाला",
+        "गुरुग्राम",
+        "फरीदाबाद",
+        "करनाल"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Mahendragarh district is part of the Gurugram division.",
+       "hi": "महेंद्रगढ़ जिला गुरुग्राम मंडल का भाग है।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district of Haryana is Agroha located?",
+       "hi": "अग्रोहा हरियाणा के किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Karnal",
+        "Hisar",
+        "Panchkula",
+        "Sonipat"
+       ],
+       "hi": [
+        "करनाल",
+        "हिसार",
+        "पंचकूला",
+        "सोनीपत"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Agroha is a town in Hisar district.",
+       "hi": "अग्रोहा हिसार जिले का एक कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which Sultan founded the town of Hisar?",
+       "hi": "हिसार नगर की स्थापना किस सुल्तान ने की थी?"
+      },
+      "o": {
+       "en": [
+        "Balban",
+        "Alauddin Khilji",
+        "Firoz Shah Tughlaq",
+        "Muhammad bin Tughlaq"
+       ],
+       "hi": [
+        "बलबन",
+        "अलाउद्दीन खिलजी",
+        "फिरोजशाह तुगलक",
+        "मुहम्मद बिन तुगलक"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Firoz Shah Tughlaq founded Hisar in the fourteenth century and built its fort and palace.",
+       "hi": "फिरोजशाह तुगलक ने चौदहवीं शताब्दी में हिसार बसाया और उसका किला तथा महल बनवाया।"
+      }
+     },
+     {
+      "q": {
+       "en": "Tilyar Lake is in which district?",
+       "hi": "तिल्यार झील किस जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Jhajjar",
+        "Sonipat",
+        "Bhiwani",
+        "Rohtak"
+       ],
+       "hi": [
+        "झज्जर",
+        "सोनीपत",
+        "भिवानी",
+        "रोहतक"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Tilyar Lake, with a mini zoo nearby, is a spot in Rohtak.",
+       "hi": "तिल्यार झील और उसके पास का चिड़ियाघर रोहतक में हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which fair at Kurukshetra is held in November-December every year?",
+       "hi": "कुरुक्षेत्र में हर वर्ष नवंबर-दिसंबर में कौन-सा मेला लगता है?"
+      },
+      "o": {
+       "en": [
+        "Gita Jayanti fair",
+        "Surajkund mela",
+        "Baisakhi fair",
+        "Pinjore festival"
+       ],
+       "hi": [
+        "गीता जयंती मेला",
+        "सूरजकुंड मेला",
+        "बैसाखी मेला",
+        "पिंजौर उत्सव"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "The Gita Jayanti fair is held at Kurukshetra in November-December.",
+       "hi": "गीता जयंती मेला कुरुक्षेत्र में नवंबर-दिसंबर में लगता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Ambala is well known for the manufacture of what?",
+       "hi": "अंबाला किस वस्तु के निर्माण के लिए प्रसिद्ध है?"
+      },
+      "o": {
+       "en": [
+        "Carpets",
+        "Silk",
+        "Scientific instruments",
+        "Sports goods"
+       ],
+       "hi": [
+        "कालीन",
+        "रेशम",
+        "वैज्ञानिक उपकरण",
+        "खेल का सामान"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Ambala has long been a centre for making scientific and laboratory instruments.",
+       "hi": "अंबाला लंबे समय से वैज्ञानिक और प्रयोगशाला उपकरण बनाने का केंद्र है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Sirsa district comes under which division of Haryana?",
+       "hi": "सिरसा जिला हरियाणा के किस मंडल में आता है?"
+      },
+      "o": {
+       "en": [
+        "Faridabad",
+        "Hisar",
+        "Gurugram",
+        "Ambala"
+       ],
+       "hi": [
+        "फरीदाबाद",
+        "हिसार",
+        "गुरुग्राम",
+        "अंबाला"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Sirsa district is part of the Hisar division.",
+       "hi": "सिरसा जिला हिसार मंडल का भाग है।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "haryana-8-2026-12-15",
+    "subject": "haryana",
+    "class": "8",
+    "date": "2026-12-15",
+    "title": {
+     "en": "Test — Class 8",
+     "hi": "टेस्ट — कक्षा 8"
+    },
+    "duration_min": 30,
+    "marks": 25,
+    "questions": [
+     {
+      "q": {
+       "en": "Deenbandhu Chhotu Ram University of Science and Technology is located at which place?",
+       "hi": "दीनबंधु छोटू राम विज्ञान एवं प्रौद्योगिकी विश्वविद्यालय किस स्थान पर है?"
+      },
+      "o": {
+       "en": [
+        "Murthal in Sonipat",
+        "Rohtak",
+        "Hisar",
+        "Sirsa"
+       ],
+       "hi": [
+        "सोनीपत का मुर्थल",
+        "रोहतक",
+        "हिसार",
+        "सिरसा"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Deenbandhu Chhotu Ram University is at Murthal in Sonipat district.",
+       "hi": "दीनबंधु छोटू राम विश्वविद्यालय सोनीपत जिले के मुर्थल में है।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district is Narnaund located?",
+       "hi": "नारनौंद किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Fatehabad",
+        "Hisar",
+        "Sonipat",
+        "Kaithal"
+       ],
+       "hi": [
+        "फतेहाबाद",
+        "हिसार",
+        "सोनीपत",
+        "कैथल"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Narnaund is a town of Hisar district.",
+       "hi": "नारनौंद, हिसार जिले का कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district is Nilokheri located?",
+       "hi": "नीलोखेड़ी किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Karnal",
+        "Sonipat",
+        "Fatehabad",
+        "Rewari"
+       ],
+       "hi": [
+        "करनाल",
+        "सोनीपत",
+        "फतेहाबाद",
+        "रेवाड़ी"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Nilokheri is a town of Karnal district.",
+       "hi": "नीलोखेड़ी, करनाल जिले का कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Sultanpur was declared a national park in which year?",
+       "hi": "सुल्तानपुर को किस वर्ष राष्ट्रीय उद्यान घोषित किया गया?"
+      },
+      "o": {
+       "en": [
+        "1971",
+        "1991",
+        "1982",
+        "2001"
+       ],
+       "hi": [
+        "1971",
+        "1991",
+        "1982",
+        "2001"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Sultanpur, earlier a bird sanctuary, was made a national park in 1991.",
+       "hi": "सुल्तानपुर, पहले पक्षी अभयारण्य, 1991 में राष्ट्रीय उद्यान बना।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district is Rania located?",
+       "hi": "रानिया किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Sirsa",
+        "Rohtak",
+        "Nuh",
+        "Palwal"
+       ],
+       "hi": [
+        "सिरसा",
+        "रोहतक",
+        "नूह",
+        "पलवल"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Rania is a town of Sirsa district.",
+       "hi": "रानिया, सिरसा जिले का कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Maharshi Dayanand University is located at which place?",
+       "hi": "महर्षि दयानंद विश्वविद्यालय किस स्थान पर है?"
+      },
+      "o": {
+       "en": [
+        "Hisar",
+        "Karnal",
+        "Sirsa",
+        "Rohtak"
+       ],
+       "hi": [
+        "हिसार",
+        "करनाल",
+        "सिरसा",
+        "रोहतक"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Maharshi Dayanand University is at Rohtak.",
+       "hi": "महर्षि दयानंद विश्वविद्यालय रोहतक में है।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district is Shahabad located?",
+       "hi": "शाहबाद किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Jind",
+        "Sirsa",
+        "Kurukshetra",
+        "Rohtak"
+       ],
+       "hi": [
+        "जींद",
+        "सिरसा",
+        "कुरुक्षेत्र",
+        "रोहतक"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Shahabad is a town of Kurukshetra district.",
+       "hi": "शाहबाद, कुरुक्षेत्र जिले का कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Safidon is in which district?",
+       "hi": "सफीदों किस जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Panipat",
+        "Jind",
+        "Kaithal",
+        "Karnal"
+       ],
+       "hi": [
+        "पानीपत",
+        "जींद",
+        "कैथल",
+        "करनाल"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Safidon is a town of Jind district.",
+       "hi": "सफीदों जींद जिले का नगर है।"
+      }
+     },
+     {
+      "q": {
+       "en": "The Shivalik hills lie in which part of Haryana?",
+       "hi": "शिवालिक पहाड़ियाँ हरियाणा के किस भाग में हैं?"
+      },
+      "o": {
+       "en": [
+        "South-west",
+        "South-east",
+        "Centre",
+        "North-east"
+       ],
+       "hi": [
+        "दक्षिण-पश्चिम",
+        "दक्षिण-पूर्व",
+        "मध्य",
+        "उत्तर-पूर्व"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "The Shivaliks form Haryana's north-eastern rim in Panchkula and Yamunanagar.",
+       "hi": "शिवालिक पंचकूला और यमुनानगर में हरियाणा का उत्तर-पूर्वी किनारा बनाती है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Fatehabad town was founded by Firoz Shah Tughlaq and named after whom?",
+       "hi": "फतेहाबाद नगर फिरोजशाह तुगलक ने बसाया और उसका नाम किसके नाम पर रखा?"
+      },
+      "o": {
+       "en": [
+        "His father",
+        "His teacher",
+        "The local chieftain",
+        "His son Fateh Khan"
+       ],
+       "hi": [
+        "उनके पिता",
+        "उनके गुरु",
+        "स्थानीय सरदार",
+        "उनके पुत्र फतेह खान"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Firoz Shah Tughlaq named the town Fatehabad after his son Fateh Khan.",
+       "hi": "फिरोजशाह तुगलक ने अपने पुत्र फतेह खान के नाम पर फतेहाबाद बसाया।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which is the largest wetland of Haryana?",
+       "hi": "हरियाणा की सबसे बड़ी आर्द्रभूमि कौन-सी है?"
+      },
+      "o": {
+       "en": [
+        "Damdama",
+        "Badkhal",
+        "Bhindawas",
+        "Tilyar"
+       ],
+       "hi": [
+        "दमदमा",
+        "बड़खल",
+        "भिंडावास",
+        "तिल्यार"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Bhindawas in Jhajjar district is the largest wetland in Haryana.",
+       "hi": "झज्जर जिले की भिंडावास हरियाणा की सबसे बड़ी आर्द्रभूमि है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Kanina is in which district?",
+       "hi": "कनीना किस जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Rewari",
+        "Bhiwani",
+        "Mahendragarh",
+        "Gurugram"
+       ],
+       "hi": [
+        "रेवाड़ी",
+        "भिवानी",
+        "महेंद्रगढ़",
+        "गुरुग्राम"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Kanina is a town of Mahendragarh district.",
+       "hi": "कनीना महेंद्रगढ़ जिले का नगर है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Kunjpura falls in which division of Haryana?",
+       "hi": "कुंजपुरा हरियाणा के किस मंडल में आता है?"
+      },
+      "o": {
+       "en": [
+        "Faridabad",
+        "Ambala",
+        "Rohtak",
+        "Karnal"
+       ],
+       "hi": [
+        "फरीदाबाद",
+        "अंबाला",
+        "रोहतक",
+        "करनाल"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Kunjpura is in Karnal district, which belongs to the Karnal division.",
+       "hi": "कुंजपुरा, करनाल जिले में है, जो करनाल मंडल में आता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "The word 'Kala Amb', the name of a memorial at Panipat, literally means what?",
+       "hi": "पानीपत के स्मारक का नाम 'काला अंब' का शब्दार्थ क्या है?"
+      },
+      "o": {
+       "en": [
+        "Black pillar",
+        "Black mango",
+        "Black horse",
+        "Black well"
+       ],
+       "hi": [
+        "काला स्तंभ",
+        "काला आम",
+        "काला घोड़ा",
+        "काला कुआँ"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Kala amb means black mango, after the tree at the memorial site.",
+       "hi": "काला अंब का अर्थ काला आम है, जो स्मारक स्थल के पेड़ के नाम पर पड़ा।"
+      }
+     },
+     {
+      "q": {
+       "en": "Karnal bunt is a disease of which crop?",
+       "hi": "कर्णाल बंट किस फसल का रोग है?"
+      },
+      "o": {
+       "en": [
+        "Wheat",
+        "Rice",
+        "Sugarcane",
+        "Cotton"
+       ],
+       "hi": [
+        "गेहूं",
+        "चावल",
+        "गन्ना",
+        "कपास"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Karnal bunt is a fungal disease that discolours wheat grain.",
+       "hi": "कर्णाल बंट गेहूं के दाने का फंगस रोग है।"
+      }
+     },
+     {
+      "q": {
+       "en": "The Sahibi river rises in the Aravallis of which state?",
+       "hi": "साहिबी नदी किस राज्य की अरावली में निकलती है?"
+      },
+      "o": {
+       "en": [
+        "Rajasthan",
+        "Haryana",
+        "Punjab",
+        "Madhya Pradesh"
+       ],
+       "hi": [
+        "राजस्थान",
+        "हरियाणा",
+        "पंजाब",
+        "मध्य प्रदेश"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "The Sahibi rises in the Aravallis of Rajasthan and drains parts of southern Haryana.",
+       "hi": "साहिबी राजस्थान की अरावली से निकलकर दक्षिणी हरियाणा को सींचती है।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district is Kalanwali located?",
+       "hi": "कालांवाली किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Sirsa",
+        "Faridabad",
+        "Charkhi Dadri",
+        "Karnal"
+       ],
+       "hi": [
+        "सिरसा",
+        "फरीदाबाद",
+        "चरखी दादरी",
+        "करनाल"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Kalanwali is a town of Sirsa district.",
+       "hi": "कालांवाली, सिरसा जिले का कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Sadhaura falls in which division of Haryana?",
+       "hi": "साधौरा हरियाणा के किस मंडल में आता है?"
+      },
+      "o": {
+       "en": [
+        "Hisar",
+        "Rohtak",
+        "Ambala",
+        "Gurugram"
+       ],
+       "hi": [
+        "हिसार",
+        "रोहतक",
+        "अंबाला",
+        "गुरुग्राम"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Sadhaura is in Yamunanagar district, which belongs to the Ambala division.",
+       "hi": "साधौरा, यमुनानगर जिले में है, जो अंबाला मंडल में आता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Saha falls in which division of Haryana?",
+       "hi": "साहा हरियाणा के किस मंडल में आता है?"
+      },
+      "o": {
+       "en": [
+        "Karnal",
+        "Ambala",
+        "Faridabad",
+        "Rohtak"
+       ],
+       "hi": [
+        "करनाल",
+        "अंबाला",
+        "फरीदाबाद",
+        "रोहतक"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Saha is in Ambala district, which belongs to the Ambala division.",
+       "hi": "साहा, अंबाला जिले में है, जो अंबाला मंडल में आता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Pehowa was known in ancient times by which name?",
+       "hi": "प्राचीन काल में पेहोवा को किस नाम से जाना जाता था?"
+      },
+      "o": {
+       "en": [
+        "Sugh",
+        "Prithudaka",
+        "Agroha",
+        "Sthaneshwar"
+       ],
+       "hi": [
+        "सुघ",
+        "पृथूदक",
+        "अग्रोहा",
+        "स्थाणेश्वर"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Pehowa was known in Sanskrit texts as Prithudaka.",
+       "hi": "संस्कृत ग्रंथों में पेहोवा को पृथूदक कहा गया है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Farrukhnagar is in which district?",
+       "hi": "फर्रुखनगर किस जिले में है?"
+      },
+      "o": {
+       "en": [
+        "Nuh",
+        "Rewari",
+        "Gurugram",
+        "Palwal"
+       ],
+       "hi": [
+        "नूह",
+        "रेवाड़ी",
+        "गुरुग्राम",
+        "पलवल"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Farrukhnagar, with its old market, is in Gurugram district.",
+       "hi": "पुराने बाजार वाला फर्रुखनगर गुरुग्राम जिले में है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Indri falls in which division of Haryana?",
+       "hi": "इंद्री हरियाणा के किस मंडल में आता है?"
+      },
+      "o": {
+       "en": [
+        "Karnal",
+        "Hisar",
+        "Faridabad",
+        "Rohtak"
+       ],
+       "hi": [
+        "करनाल",
+        "हिसार",
+        "फरीदाबाद",
+        "रोहतक"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Indri is in Karnal district, which belongs to the Karnal division.",
+       "hi": "इंद्री, करनाल जिले में है, जो करनाल मंडल में आता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district is Julana located?",
+       "hi": "जुलाना किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Faridabad",
+        "Sonipat",
+        "Jind",
+        "Gurugram"
+       ],
+       "hi": [
+        "फरीदाबाद",
+        "सोनीपत",
+        "जींद",
+        "गुरुग्राम"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Julana is a town of Jind district.",
+       "hi": "जुलाना, जींद जिले का कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district is Kalayat located?",
+       "hi": "कलायत किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Hisar",
+        "Yamunanagar",
+        "Panipat",
+        "Kaithal"
+       ],
+       "hi": [
+        "हिसार",
+        "यमुनानगर",
+        "पानीपत",
+        "कैथल"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Kalayat is a town of Kaithal district.",
+       "hi": "कलायत, कैथल जिले का कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "The Sheetla Mata fair is held at which place?",
+       "hi": "शीतला माता का मेला किस स्थान पर लगता है?"
+      },
+      "o": {
+       "en": [
+        "Faridabad",
+        "Rohtak",
+        "Bhiwani",
+        "Gurugram"
+       ],
+       "hi": [
+        "फरीदाबाद",
+        "रोहतक",
+        "भिवानी",
+        "गुरुग्राम"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "The Sheetla Mata fair is held at Gurugram.",
+       "hi": "शीतला माता का मेला गुरुग्राम में लगता है।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "haryana-9-2026-12-15",
+    "subject": "haryana",
+    "class": "9",
+    "date": "2026-12-15",
+    "title": {
+     "en": "Test — Class 9",
+     "hi": "टेस्ट — कक्षा 9"
+    },
+    "duration_min": 30,
+    "marks": 25,
+    "questions": [
+     {
+      "q": {
+       "en": "Which of these towns is NOT in Jhajjar district?",
+       "hi": "इनमें से कौन-सा कस्बा झज्जर जिले में नहीं है?"
+      },
+      "o": {
+       "en": [
+        "Matanhail",
+        "Kosli",
+        "Bahadurgarh",
+        "Beri"
+       ],
+       "hi": [
+        "मातनहेल",
+        "कोसली",
+        "बहादुरगढ़",
+        "बेरी"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Kosli lies outside Jhajjar district; the other three are in it.",
+       "hi": "कोसली, झज्जर जिले से बाहर है; शेष तीन इसी जिले में हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district of Haryana is Ismailabad located?",
+       "hi": "इस्माइलाबाद हरियाणा के किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Panchkula",
+        "Sonipat",
+        "Faridabad",
+        "Kurukshetra"
+       ],
+       "hi": [
+        "पंचकूला",
+        "सोनीपत",
+        "फरीदाबाद",
+        "कुरुक्षेत्र"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Ismailabad is a town in Kurukshetra district.",
+       "hi": "इस्माइलाबाद कुरुक्षेत्र जिले का एक कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in the same district as Saha?",
+       "hi": "साहा के समान जिले में कौन-सा कस्बा है?"
+      },
+      "o": {
+       "en": [
+        "Siwan",
+        "Shahzadpur",
+        "Ismailabad",
+        "Pundri"
+       ],
+       "hi": [
+        "सिवान",
+        "शाहजादपुर",
+        "इस्माइलाबाद",
+        "पुंडरी"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Saha and Shahzadpur are both towns of Ambala district.",
+       "hi": "साहा और शाहजादपुर दोनों अंबाला जिले के कस्बे हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns is NOT in Rewari district?",
+       "hi": "इनमें से कौन-सा कस्बा रेवाड़ी जिले में नहीं है?"
+      },
+      "o": {
+       "en": [
+        "Kosli",
+        "Bawal",
+        "Dahina",
+        "Assandh"
+       ],
+       "hi": [
+        "कोसली",
+        "बावल",
+        "दहीना",
+        "अस्संध"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Assandh lies outside Rewari district; the other three are in it.",
+       "hi": "अस्संध, रेवाड़ी जिले से बाहर है; शेष तीन इसी जिले में हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns is NOT in the same district as Ismailabad?",
+       "hi": "इस्माइलाबाद के जिले में कौन-सा कस्बा नहीं है?"
+      },
+      "o": {
+       "en": [
+        "Pehowa",
+        "Sohna",
+        "Shahabad",
+        "Thanesar"
+       ],
+       "hi": [
+        "पेहोवा",
+        "सोहना",
+        "शाहबाद",
+        "थानेसर"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Sohna is in a different district; the other three share Ismailabad's district.",
+       "hi": "सोहना दूसरे जिले में है; शेष तीन इस्माइलाबाद के जिले में हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Chaudhary Charan Singh Haryana Agricultural University is located at which place?",
+       "hi": "चौधरी चरण सिंह हरियाणा कृषि विश्वविद्यालय किस स्थान पर है?"
+      },
+      "o": {
+       "en": [
+        "Karnal",
+        "Rohtak",
+        "Hisar",
+        "Gurugram"
+       ],
+       "hi": [
+        "करनाल",
+        "रोहतक",
+        "हिसार",
+        "गुरुग्राम"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "The agricultural university is at Hisar in western Haryana.",
+       "hi": "यह कृषि विश्वविद्यालय पश्चिमी हरियाणा के हिसार में है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Sakshi Malik, who won an Olympic medal in wrestling, is from which district?",
+       "hi": "कुश्ती में ओलंपिक पदक जीतने वाली साक्षी मलिक किस जिले से हैं?"
+      },
+      "o": {
+       "en": [
+        "Jhajjar",
+        "Rohtak",
+        "Hisar",
+        "Sonipat"
+       ],
+       "hi": [
+        "झज्जर",
+        "रोहतक",
+        "हिसार",
+        "सोनीपत"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Sakshi Malik belongs to Mokhra village in Rohtak district.",
+       "hi": "साक्षी मलिक रोहतक जिले के मोखरा गाँव की हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "How many divisions does Haryana have for administrative purposes?",
+       "hi": "प्रशासनिक दृष्टि से हरियाणा में कितने मंडल हैं?"
+      },
+      "o": {
+       "en": [
+        "Six",
+        "Four",
+        "Five",
+        "Eight"
+       ],
+       "hi": [
+        "छह",
+        "चार",
+        "पाँच",
+        "आठ"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Haryana has six divisions, each headed by a Divisional Commissioner.",
+       "hi": "हरियाणा में छह मंडल हैं, जिनमें से प्रत्येक का प्रमुख मंडल आयुक्त होता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Ellenabad falls in which division of Haryana?",
+       "hi": "ऐलनाबाद हरियाणा के किस मंडल में आता है?"
+      },
+      "o": {
+       "en": [
+        "Hisar",
+        "Rohtak",
+        "Gurugram",
+        "Faridabad"
+       ],
+       "hi": [
+        "हिसार",
+        "रोहतक",
+        "गुरुग्राम",
+        "फरीदाबाद"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Ellenabad is in Sirsa district, which belongs to the Hisar division.",
+       "hi": "ऐलनाबाद, सिरसा जिले में है, जो हिसार मंडल में आता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district of Haryana is Loharu located?",
+       "hi": "लोहारू हरियाणा के किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Bhiwani",
+        "Jind",
+        "Nuh",
+        "Rohtak"
+       ],
+       "hi": [
+        "भिवानी",
+        "जींद",
+        "नूंह",
+        "रोहतक"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Loharu is a town in Bhiwani district.",
+       "hi": "लोहारू भिवानी जिले का एक कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in the same district as Pinjore?",
+       "hi": "पिंजौर के समान जिले में कौन-सा कस्बा है?"
+      },
+      "o": {
+       "en": [
+        "Safidon",
+        "Madlauda",
+        "Gharaunda",
+        "Morni"
+       ],
+       "hi": [
+        "सफीदों",
+        "मदलौदा",
+        "घरौंडा",
+        "मोरनी"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Pinjore and Morni are both towns of Panchkula district.",
+       "hi": "पिंजौर और मोरनी दोनों पंचकूला जिले के कस्बे हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "The KMP Expressway connects Kundli and Palwal through which town?",
+       "hi": "केएमपी एक्सप्रेसवे कुंडली और पलवल को किस कस्बे से होकर जोड़ता है?"
+      },
+      "o": {
+       "en": [
+        "Manesar",
+        "Panipat",
+        "Rohtak",
+        "Jhajjar"
+       ],
+       "hi": [
+        "मानेसर",
+        "पानीपत",
+        "रोहतक",
+        "झज्जर"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "KMP stands for Kundli-Manesar-Palwal.",
+       "hi": "केएमपी का अर्थ है कुंडली-मानेसर-पलवल।"
+      }
+     },
+     {
+      "q": {
+       "en": "The Western Yamuna Canal takes off from a barrage in which district?",
+       "hi": "पश्चिमी यमुना नहर किस जिले के बैराज से निकलती है?"
+      },
+      "o": {
+       "en": [
+        "Karnal",
+        "Panipat",
+        "Yamunanagar",
+        "Sonipat"
+       ],
+       "hi": [
+        "करनाल",
+        "पानीपत",
+        "यमुनानगर",
+        "सोनीपत"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "The canal starts from the Tajewala-Hathnikund barrage in Yamunanagar district.",
+       "hi": "यह नहर यमुनानगर जिले के ताजेवाला-हथनीकुंड बैराज से निकलती है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Sir Chhotu Ram is popularly known by which title meaning 'friend of the poor'?",
+       "hi": "सर छोटू राम को 'गरीबों का मित्र' अर्थ वाले किस उपनाम से जाना जाता है?"
+      },
+      "o": {
+       "en": [
+        "Loknayak",
+        "Deshbandhu",
+        "Deenbandhu",
+        "Punjab Kesari"
+       ],
+       "hi": [
+        "लोकनायक",
+        "देशबंधु",
+        "दीनबंधु",
+        "पंजाब केसरी"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Chhotu Ram worked for the peasantry and is remembered as Deenbandhu.",
+       "hi": "छोटू राम ने किसानों के लिए कार्य किया और दीनबंधु के रूप में याद किए जाते हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "In which district of Haryana is Shahabad Markanda located?",
+       "hi": "शहाबाद मारकंडा हरियाणा के किस जिले में स्थित है?"
+      },
+      "o": {
+       "en": [
+        "Kurukshetra",
+        "Mahendragarh",
+        "Rewari",
+        "Ambala"
+       ],
+       "hi": [
+        "कुरुक्षेत्र",
+        "महेंद्रगढ़",
+        "रेवाड़ी",
+        "अंबाला"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Shahabad Markanda is a town in Kurukshetra district.",
+       "hi": "शहाबाद मारकंडा कुरुक्षेत्र जिले का एक कस्बा है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns lies in the same district as Mullana?",
+       "hi": "मुल्लाना के समान जिले में कौन-सा कस्बा है?"
+      },
+      "o": {
+       "en": [
+        "Tohana",
+        "Bahadurgarh",
+        "Shahzadpur",
+        "Nagina"
+       ],
+       "hi": [
+        "टोहाना",
+        "बहादुरगढ़",
+        "शाहजादपुर",
+        "नगीना"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Mullana and Shahzadpur are both towns of Ambala district.",
+       "hi": "मुल्लाना और शाहजादपुर दोनों अंबाला जिले के कस्बे हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Kurukshetra University was established in which year?",
+       "hi": "कुरुक्षेत्र विश्वविद्यालय की स्थापना किस वर्ष हुई?"
+      },
+      "o": {
+       "en": [
+        "1947",
+        "1966",
+        "1970",
+        "1956"
+       ],
+       "hi": [
+        "1947",
+        "1966",
+        "1970",
+        "1956"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Kurukshetra University was founded in 1956.",
+       "hi": "कुरुक्षेत्र विश्वविद्यालय 1956 में स्थापित हुआ।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns is NOT in Karnal district?",
+       "hi": "इनमें से कौन-सा कस्बा करनाल जिले में नहीं है?"
+      },
+      "o": {
+       "en": [
+        "Ismailabad",
+        "Assandh",
+        "Gharaunda",
+        "Indri"
+       ],
+       "hi": [
+        "इस्माइलाबाद",
+        "अस्संध",
+        "घरौंडा",
+        "इंद्री"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Ismailabad lies outside Karnal district; the other three are in it.",
+       "hi": "इस्माइलाबाद, करनाल जिले से बाहर है; शेष तीन इसी जिले में हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Taoru falls in which division of Haryana?",
+       "hi": "तावडू हरियाणा के किस मंडल में आता है?"
+      },
+      "o": {
+       "en": [
+        "Faridabad",
+        "Gurugram",
+        "Karnal",
+        "Rohtak"
+       ],
+       "hi": [
+        "फरीदाबाद",
+        "गुरुग्राम",
+        "करनाल",
+        "रोहतक"
+       ]
+      },
+      "a": 0,
+      "e": {
+       "en": "Taoru is in Nuh district, which belongs to the Faridabad division.",
+       "hi": "तावडू, नूह जिले में है, जो फरीदाबाद मंडल में आता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Under the Haryana Panchayati Raj (Second Amendment) Act, 2020, women are assured what share of participation in Panchayati Raj bodies?",
+       "hi": "हरियाणा पंचायती राज (द्वितीय संशोधन) अधिनियम, 2020 के अंतर्गत पंचायती राज संस्थाओं में महिलाओं की कितनी भागीदारी सुनिश्चित की गई है?"
+      },
+      "o": {
+       "en": [
+        "One third",
+        "One fourth",
+        "One half",
+        "None"
+       ],
+       "hi": [
+        "एक-तिहाई",
+        "एक-चौथाई",
+        "आधी",
+        "कोई नहीं"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "The 2020 amendment provides for half the seats in Haryana's panchayats to go to women.",
+       "hi": "2020 के संशोधन में हरियाणा की पंचायतों के आधे स्थान महिलाओं को देने का प्रावधान है।"
+      }
+     },
+     {
+      "q": {
+       "en": "The SYL canal dispute is between Haryana and which state?",
+       "hi": "एसवाईएल नहर विवाद हरियाणा और किस राज्य के बीच है?"
+      },
+      "o": {
+       "en": [
+        "Rajasthan",
+        "Uttar Pradesh",
+        "Himachal Pradesh",
+        "Punjab"
+       ],
+       "hi": [
+        "राजस्थान",
+        "उत्तर प्रदेश",
+        "हिमाचल प्रदेश",
+        "पंजाब"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "The Sutlej-Yamuna Link dispute is mainly between Punjab and Haryana.",
+       "hi": "सतलुज-यमुना लिंक विवाद मुख्यतः पंजाब और हरियाणा के बीच है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Kalanwali falls in which division of Haryana?",
+       "hi": "कालांवाली हरियाणा के किस मंडल में आता है?"
+      },
+      "o": {
+       "en": [
+        "Gurugram",
+        "Faridabad",
+        "Rohtak",
+        "Hisar"
+       ],
+       "hi": [
+        "गुरुग्राम",
+        "फरीदाबाद",
+        "रोहतक",
+        "हिसार"
+       ]
+      },
+      "a": 3,
+      "e": {
+       "en": "Kalanwali is in Sirsa district, which belongs to the Hisar division.",
+       "hi": "कालांवाली, सिरसा जिले में है, जो हिसार मंडल में आता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns is NOT in Nuh district?",
+       "hi": "इनमें से कौन-सा कस्बा नूह जिले में नहीं है?"
+      },
+      "o": {
+       "en": [
+        "Punhana",
+        "Murthal",
+        "Ferozepur Jhirka",
+        "Taoru"
+       ],
+       "hi": [
+        "पुन्हाना",
+        "मुरथल",
+        "फिरोजपुर झिरका",
+        "तावडू"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Murthal lies outside Nuh district; the other three are in it.",
+       "hi": "मुरथल, नूह जिले से बाहर है; शेष तीन इसी जिले में हैं।"
+      }
+     },
+     {
+      "q": {
+       "en": "Matanhail falls in which division of Haryana?",
+       "hi": "मातनहेल हरियाणा के किस मंडल में आता है?"
+      },
+      "o": {
+       "en": [
+        "Karnal",
+        "Rohtak",
+        "Hisar",
+        "Ambala"
+       ],
+       "hi": [
+        "करनाल",
+        "रोहतक",
+        "हिसार",
+        "अंबाला"
+       ]
+      },
+      "a": 1,
+      "e": {
+       "en": "Matanhail is in Jhajjar district, which belongs to the Rohtak division.",
+       "hi": "मातनहेल, झज्जर जिले में है, जो रोहतक मंडल में आता है।"
+      }
+     },
+     {
+      "q": {
+       "en": "Which of these towns is NOT in the same district as Morni?",
+       "hi": "मोरनी के जिले में कौन-सा कस्बा नहीं है?"
+      },
+      "o": {
+       "en": [
+        "Kalka",
+        "Raipur Rani",
+        "Ateli",
+        "Pinjore"
+       ],
+       "hi": [
+        "कालका",
+        "रायपुर रानी",
+        "अटेली",
+        "पिंजौर"
+       ]
+      },
+      "a": 2,
+      "e": {
+       "en": "Ateli is in a different district; the other three share Morni's district.",
+       "hi": "अटेली दूसरे जिले में है; शेष तीन मोरनी के जिले में हैं।"
+      }
+     }
+    ]
+   },
+   {
     "id": "hssc-cet-english-2026-12-15",
     "exam": "hssc-cet",
     "kind": "subject",
